@@ -24,10 +24,9 @@ object WidgetPreviewPublisher {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) return
         val appContext = context.applicationContext
         val prefs = appContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-        // lastUpdateTime changes with every install, including debug builds with the same version.
-        val install = appContext.packageManager
-            .getPackageInfo(appContext.packageName, 0)
-            .lastUpdateTime
+        // lastUpdateTime changes with every installation, including debug builds with the same version.
+        val install =
+            appContext.packageManager.getPackageInfo(appContext.packageName, 0).lastUpdateTime
         if (prefs.getLong(KEY_PUBLISHED_FOR_INSTALL, 0L) == install) return
 
         try {
