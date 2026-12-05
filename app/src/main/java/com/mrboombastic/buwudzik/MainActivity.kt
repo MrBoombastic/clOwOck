@@ -48,6 +48,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -73,6 +74,7 @@ import com.mrboombastic.buwudzik.ui.utils.ThemeUtils
 import com.mrboombastic.buwudzik.utils.AppLogger
 import com.mrboombastic.buwudzik.viewmodels.MainViewModel
 import com.mrboombastic.buwudzik.viewmodels.StartupUpdateViewModel
+import com.mrboombastic.buwudzik.widget.WidgetPreviewPublisher
 import com.mrboombastic.buwudzik.widget.WidgetUpdateScheduler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -212,6 +214,9 @@ class MainActivity : AppCompatActivity() {
         // Schedule Worker or Alarm
         if (BluetoothUtils.hasBluetoothPermissions(applicationContext)) {
             scheduleUpdates(applicationContext, settingsRepository.updateInterval)
+        }
+        lifecycleScope.launch(Dispatchers.Default) {
+            WidgetPreviewPublisher.publishIfNeeded(applicationContext)
         }
 
         val viewModel: MainViewModel by viewModels {

@@ -24,6 +24,7 @@ import androidx.glance.LocalSize
 import androidx.glance.action.actionStartActivity
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
+import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionRunCallback
 import androidx.glance.appwidget.action.actionStartActivity
@@ -50,6 +51,7 @@ import androidx.glance.text.TextStyle
 import com.mrboombastic.buwudzik.MainActivity
 import com.mrboombastic.buwudzik.R
 import com.mrboombastic.buwudzik.utils.TimeFormatUtils.formatAbsoluteTime
+import java.util.Calendar
 import java.util.Locale
 
 class SensorGlanceWidget : GlanceAppWidget() {
@@ -86,15 +88,8 @@ class SensorGlanceWidget : GlanceAppWidget() {
                 val hasError = prefs[KEY_HAS_ERROR] ?: sensorRepo.hasUpdateError()
                 val isLoading = prefs[KEY_IS_LOADING] ?: sensorRepo.isLoading()
 
-                val language = settingsRepo.language
                 val showWidgetError = settingsRepo.showWidgetError
-
-                val ctx = LocalContext.current
-                val locale = if (language == "system") {
-                    ctx.resources.configuration.locales[0]
-                } else {
-                    Locale.forLanguageTag(language)
-                }
+                val locale = widgetLocale(context, settingsRepo)
 
                 val tempText = temp?.let { "%.1f°C".format(locale, it) } ?: "—"
                 val humidityText = humidity?.let { "💧%.0f%%".format(locale, it) } ?: ""
@@ -126,6 +121,48 @@ class SensorGlanceWidget : GlanceAppWidget() {
                     isOutdated = mac.isEmpty()
                 )
             }
+        }
+    }
+
+    /** Sample widget for the widget picker (Android 15+), published by [WidgetPreviewPublisher]. */
+    override suspend fun providePreview(context: Context, widgetCategory: Int) {
+        val locale =
+            widgetLocale(context, com.mrboombastic.buwudzik.data.SettingsRepository(context))
+        val sampleUpdate = Calendar.getInstance().apply {
+            set(Calendar.HOUR_OF_DAY, 12)
+            set(Calendar.MINUTE, 30)
+        }.timeInMillis
+        provideContent {
+            GlanceTheme {
+                WidgetContent(
+                    mac = "",
+                    tempText = "%.1f°C".format(locale, 21.5),
+                    humidityText = "💧%.0f%%".format(locale, 45.0),
+                    batteryText = "🔋95%",
+                    lastUpdateText = formatAbsoluteTime(sampleUpdate, locale),
+                    hasError = false,
+                    isLoading = false,
+                    hasData = true,
+                    deviceName = "",
+                    size = LocalSize.current,
+                )
+            }
+        }
+    }
+
+    /** One 2×1 size, so the preview matches a freshly placed widget instead of its minimum size. */
+    override val previewSizeMode: PreviewSizeMode =
+        SizeMode.Responsive(setOf(DpSize(180.dp, 80.dp)))
+
+    private fun widgetLocale(
+        context: Context,
+        settingsRepo: com.mrboombastic.buwudzik.data.SettingsRepository,
+    ): Locale {
+        val language = settingsRepo.language
+        return if (language == "system") {
+            context.resources.configuration.locales[0]
+        } else {
+            Locale.forLanguageTag(language)
         }
     }
 

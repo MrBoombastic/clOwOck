@@ -1,43 +1,40 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?><!-- Static picker preview for Android 12-14. Android 15+ shows the generated preview from
+     SensorGlanceWidget.providePreview instead. Mirrors the compact 2x1 widget. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:tools="http://schemas.android.com/tools"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@color/widget_background"
+    android:background="@drawable/widget_preview_background"
         android:gravity="center"
         android:orientation="vertical"
-        android:padding="12dp"
-        tools:ignore="Overdraw">
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="6dp"
+    tools:ignore="HardcodedText">
 
     <TextView
             android:layout_width="wrap_content"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:gravity="center"
+        android:layout_height="wrap_content"
             android:text="21.5°C"
             android:textColor="@color/widget_text_primary"
-            android:textSize="28sp"
-            android:textStyle="bold"
-            tools:ignore="HardcodedText" />
+        android:textSize="20sp"
+        android:textStyle="bold" />
 
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="💧 65%   🔋 95%"
+        android:layout_marginTop="2dp"
+        android:text="💧45%   🔋95%"
             android:textColor="@color/widget_text_secondary"
-            android:textSize="14sp"
-            tools:ignore="HardcodedText" />
+        android:textSize="12sp" />
 
     <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:drawablePadding="4dp"
+        android:drawableEnd="@drawable/ic_refresh"
+        android:drawableTint="@color/widget_icon_tint"
             android:gravity="center_vertical"
-            android:text="2 min ago"
+        android:text="01.06 12:30"
             android:textColor="@color/widget_text_secondary"
             android:textSize="10sp"
-            android:drawableEnd="@drawable/ic_refresh"
-            android:drawableTint="@color/widget_icon_tint"
-            tools:ignore="HardcodedText,SmallSp,UseCompatTextViewDrawableXml" />
+        tools:ignore="SmallSp,UseCompatTextViewDrawableXml" />
 </LinearLayout>

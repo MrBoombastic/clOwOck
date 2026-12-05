@@ -6,7 +6,12 @@ import android.content.Context
 import android.content.Intent
 import com.mrboombastic.buwudzik.data.SettingsRepository
 import com.mrboombastic.buwudzik.utils.AppLogger
+import com.mrboombastic.buwudzik.widget.WidgetPreviewPublisher
 import com.mrboombastic.buwudzik.widget.WidgetUpdateScheduler
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 
 /**
  * Receiver that triggers a widget update after the device boots.
@@ -36,6 +41,17 @@ class BootReceiver : BroadcastReceiver() {
                 TAG,
                 "Scheduled initial and periodic widget updates every $intervalMinutes minutes"
             )
+
+            if (intent.action == Intent.ACTION_MY_PACKAGE_REPLACED) {
+                val pendingResult = goAsync()
+                CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
+                    try {
+                        WidgetPreviewPublisher.publishIfNeeded(context)
+                    } finally {
+                        pendingResult.finish()
+                    }
+                }
+            }
         }
     }
 }
