@@ -24,7 +24,10 @@ var name = "1.13.1"
 configure<ApplicationExtension> {
     val canaryBuild = providers.gradleProperty("CANARY_BUILD").orNull
     namespace = "com.mrboombastic.buwudzik"
-    compileSdk = targetSDK
+    // Compose 1.13 needs the 37.1 minor SDK to compile against; targetSdk stays at 37.
+    compileSdk {
+        version = release(targetSDK) { minorApiLevel = 1 }
+    }
 
     defaultConfig.apply {
         applicationId = "com.mrboombastic.buwudzik"

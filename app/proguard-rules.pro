@@ -19,3 +19,8 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Glance creates ActionCallback implementations by reflection (actionRunCallback<T>()).
+# Its own consumer rule keeps these classes but not their constructors, which R8 full mode
+# then removes, and widget clicks fail with NoSuchMethodException.
+-keep class * implements androidx.glance.appwidget.action.ActionCallback { <init>(); }
