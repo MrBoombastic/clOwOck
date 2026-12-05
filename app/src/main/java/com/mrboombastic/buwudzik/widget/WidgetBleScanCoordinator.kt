@@ -18,7 +18,6 @@ import androidx.core.content.edit
 import androidx.core.net.toUri
 import com.mrboombastic.buwudzik.data.DeviceProfileRepository
 import com.mrboombastic.buwudzik.data.SensorRepository
-import com.mrboombastic.buwudzik.data.WidgetPreferencesRepository
 import com.mrboombastic.buwudzik.data.normalizedBluetoothMac
 import com.mrboombastic.buwudzik.device.BleConstants.UUID_SERVICE_ADVERTISING
 import com.mrboombastic.buwudzik.device.SensorAdvertisementParser
@@ -40,11 +39,7 @@ object WidgetBleScanCoordinator {
     @SuppressLint("MissingPermission")
     suspend fun startScheduledScan(context: Context) {
         val appContext = context.applicationContext
-        val allMacs = WidgetPreferencesRepository(appContext)
-            .getAllWidgetMacs()
-            .values
-            .map { it.normalizedBluetoothMac() }
-            .toSet()
+        val allMacs = WidgetDeviceBindings.allMacs(appContext)
 
         val invalidMacs = allMacs.filterTo(mutableSetOf()) {
             !BluetoothAdapter.checkBluetoothAddress(it)
@@ -57,6 +52,7 @@ object WidgetBleScanCoordinator {
             BluetoothAdapter.checkBluetoothAddress(it)
         }
         if (targetMacs.isEmpty()) {
+            AppLogger.i(TAG, "No widget is bound to a saved device; scheduled scan skipped")
             finishScan(appContext)
             return
         }

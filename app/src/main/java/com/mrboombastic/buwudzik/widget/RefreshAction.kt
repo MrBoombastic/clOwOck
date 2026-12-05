@@ -1,14 +1,11 @@
 package com.mrboombastic.buwudzik.widget
 
-import android.appwidget.AppWidgetManager
 import android.content.Context
 import androidx.core.content.ContextCompat
 import androidx.glance.GlanceId
 import androidx.glance.action.ActionParameters
-import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.action.ActionCallback
 import com.mrboombastic.buwudzik.data.SensorRepository
-import com.mrboombastic.buwudzik.data.WidgetPreferencesRepository
 import com.mrboombastic.buwudzik.utils.AppLogger
 
 /**
@@ -28,21 +25,9 @@ class RefreshAction : ActionCallback {
     ) {
         AppLogger.d(TAG, "Refresh button clicked, triggering sensor update")
 
-        val appWidgetId = try {
-            GlanceAppWidgetManager(context).getAppWidgetId(glanceId)
-        } catch (e: Exception) {
-            AppLogger.e(TAG, "Could not resolve AppWidget id for glance", e)
-            AppWidgetManager.INVALID_APPWIDGET_ID
-        }
-
-        val mac = if (appWidgetId != AppWidgetManager.INVALID_APPWIDGET_ID) {
-            WidgetPreferencesRepository(context).getDeviceMacForWidget(appWidgetId)
-        } else {
-            null
-        }
-
-        if (mac.isNullOrEmpty()) {
-            AppLogger.w(TAG, "No MAC mapped for widget $appWidgetId; refresh ignored")
+        val mac = WidgetDeviceBindings.macFor(context, glanceId)
+        if (mac == null) {
+            AppLogger.w(TAG, "Widget is not bound to a saved device; refresh ignored")
             return
         }
 
