@@ -135,3 +135,7 @@ scratch
 mapping.txt
 # Local test files (e.g. original clock firmware) that must not be committed
 app/src/test/local/
+
+# Python
+__pycache__/
+*.pyc

@@ -239,5 +239,5 @@
     <string name="licence_what_freertos">Système temps réel</string>
     <string name="licence_what_telink">SDK de la puce</string>
     <string name="licence_what_flasher">Méthode de mise à jour du firmware</string>
-    <string name="history_tile">Historique de température</string>
+    <string name="history_tile">Historique</string>
 </resources>

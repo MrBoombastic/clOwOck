@@ -239,5 +239,5 @@
     <string name="licence_what_freertos">Real-time system</string>
     <string name="licence_what_telink">Chip SDK</string>
     <string name="licence_what_flasher">Firmware update method</string>
-    <string name="history_tile">Temperature history</string>
+    <string name="history_tile">History</string>
 </resources>

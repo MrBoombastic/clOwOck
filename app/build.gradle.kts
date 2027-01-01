@@ -24,9 +24,9 @@ var name = "2.0.0-beta.1"
 configure<ApplicationExtension> {
     val canaryBuild = providers.gradleProperty("CANARY_BUILD").orNull
     namespace = "com.mrboombastic.buwudzik"
-    // Compose 1.13 needs the 37.1 minor SDK to compile against; targetSdk stays at 37.
+    // Compose 1.13 and markdown-renderer 0.47 need the 37.2 minor SDK to compile against; targetSdk stays at 37.
     compileSdk {
-        version = release(targetSDK) { minorApiLevel = 1 }
+        version = release(targetSDK) { minorApiLevel = 2 }
     }
 
     defaultConfig.apply {
