@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Updates and backup (ClockToolsScreen) and the clock's event log. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General -->
+    <string name="tools_clock_busy">The clock is busy. Try again in a moment.</string>
+    <string name="tools_action_failed_fmt">%1$s: %2$s</string>
+    <string name="tools_label_then_text">%1$s.\n\n%2$s</string>
+    <string name="tools_needs_connection">Needs a connection</string>
+    <string name="tools_start">Start</string>
+    <string name="tools_action_read_status">Read status</string>
+
+    <!-- Firmware -->
+    <string name="tools_group_firmware">Firmware</string>
+    <string name="tools_clock_firmware">Clock firmware</string>
+    <string name="tools_fw_original">Original</string>
+    <string name="tools_fw_not_connected">Not connected</string>
+    <string name="tools_fw_modified">Modified</string>
+    <string name="tools_fw_modified_test">Modified · test version</string>
+    <string name="tools_fw_modified_version">Modified · version %1$s</string>
+    <string name="tools_fw_kind_modified">A clock update</string>
+    <string name="tools_fw_kind_original">The original Qingping software</string>
+
+    <!-- Full backup -->
+    <string name="tools_backup">Back up firmware</string>
+    <string name="tools_backup_confirm_text">Takes a few minutes. The clock keeps working; keep the phone close.</string>
+    <string name="tools_backing_up">Backing up…</string>
+    <string name="tools_backup_ready">Backup done. Choose where to save it.</string>
+    <string name="tools_backup_saved">Firmware backup saved</string>
+    <string name="tools_backup_not_saved">The backup was not saved</string>
+    <string name="tools_backup_failed">The backup didn\'t finish; the clock works as before. Try again closer to the clock.</string>
+
+    <!-- Install from a file -->
+    <string name="tools_install_file">Install firmware from a file</string>
+    <string name="tools_install_file_desc">Also from a full backup</string>
+    <string name="tools_backup_no_firmware">No complete clock firmware was found in this backup</string>
+    <string name="tools_not_firmware">This file is not a firmware for this clock</string>
+    <string name="tools_fw_from_backup">, from a full backup. Only the firmware is restored; alarms and settings stay as they are now</string>
+    <string name="tools_fw_other_version">. Not the version that comes with this app. An older version can lose the PIN, the ringtone and settings</string>
+    <string name="tools_file_is_original">This file holds the original firmware, and the clock already has it</string>
+
+    <!-- Install / update the modified firmware -->
+    <string name="tools_update_to">Update to version %1$s</string>
+    <string name="tools_install_plus">Install the modified firmware</string>
+    <string name="tools_installed_test">Installed: a test version</string>
+    <string name="tools_installed_version">Installed: version %1$s</string>
+    <string name="tools_up_to_date">Up to date</string>
+    <string name="tools_version">Version %1$s</string>
+    <string name="tools_plus_firmware_version">Modified firmware, version %1$s</string>
+    <string name="tools_update_confirm_title">Install this update?</string>
+    <string name="tools_update_confirm_text">Keep the phone next to the clock and the screen on. The clock restarts when it is done.</string>
+    <string name="tools_install">Install</string>
+    <string name="tools_updated_connected">Clock updated and connected</string>
+    <string name="tools_update_sent">Update sent. Connect again when the clock shows the time.</string>
+    <string name="tools_update_stopped">The transfer stopped. The clock keeps its current firmware. Try again in a moment.</string>
+    <string name="tools_update_failed">Update failed: %1$s</string>
+
+    <!-- Install over the original firmware -->
+    <string name="tools_activate_title">Install the modified firmware?</string>
+    <string name="tools_activate_text">1. Close the Qingping app.\n2. Hold the clock\'s top button for 2-3 seconds.\n3. Tap Start right away.\n\nThe original software stays stored on the clock. Keep the phone close and the screen on.</string>
+    <string name="tools_activate_connected">Installed and connected</string>
+    <string name="tools_activate_sent">Sent. Connect again when the clock shows the time.</string>
+    <string name="tools_pairing_refused">The clock didn\'t accept the connection. Hold its button for 2-3 seconds until the Bluetooth icon blinks, then tap Start right away.</string>
+    <string name="tools_already_modified">The clock already has the modified firmware. Connect to it first, then update.</string>
+    <string name="tools_activate_stopped">The transfer stopped. The clock keeps the original firmware. Hold its button for 2-3 seconds again, then tap Start.</string>
+    <string name="tools_failed">Failed: %1$s</string>
+
+    <!-- Back to the original firmware -->
+    <string name="tools_return_original">Return to the original firmware</string>
+    <string name="tools_already_original">Already original</string>
+    <string name="tools_return">Return</string>
+    <string name="tools_original_ring_text">The original firmware doesn\'t support your ringtone. Change it to a supported one now?</string>
+    <string name="tools_dont_change">Don\'t change</string>
+    <string name="tools_change">Change</string>
+    <string name="tools_downloading_original">Downloading the original firmware…</string>
+    <string name="tools_original_download_failed">Couldn\'t download the original firmware from Qingping. Check the internet connection and try again. Nothing was changed on the clock.</string>
+    <string name="tools_original_done">Done. The clock runs the original software. To connect: hold the clock\'s button for 2 seconds until the Bluetooth icon blinks, then tap Connect.</string>
+    <string name="tools_original_not_found">Sent, but the clock was not found yet. If its screen doesn\'t show the time, take both batteries out for 10 seconds and put them back.</string>
+    <string name="tools_ring_not_replaced">Could not replace the ringtone. The clock keeps the modified firmware. Move the phone closer and try again.</string>
+    <string name="tools_original_failed">Could not install. The clock keeps the modified firmware.</string>
+
+    <!-- Settings and alarms -->
+    <string name="tools_group_settings">Settings and alarms</string>
+    <string name="tools_save_file">Save to a file</string>
+    <string name="tools_restore_file">Restore from a file</string>
+    <string name="tools_action_save_settings">Save settings copy</string>
+    <string name="tools_action_restore_settings">Restore settings</string>
+    <string name="tools_settings_saved">Settings saved</string>
+    <string name="tools_not_settings_file">This is not a settings file saved by this app. Nothing was changed.</string>
+    <string name="tools_restored">Settings and alarms restored</string>
+    <string name="tools_restored_alarms_off">Settings and alarms restored. Note: in this file all alarms are off, so none will ring.</string>
+
+    <!-- The clock's event log -->
+    <string name="log_started">Clock started</string>
+    <string name="log_started_bt_5min">Bluetooth off after 5 min</string>
+    <string name="log_settings_empty">settings memory was empty</string>
+    <string name="log_settings_other">settings of another version</string>
+    <string name="log_settings_repaired">settings repaired</string>
+    <string name="log_settings_renewed">settings memory renewed once</string>
+    <string name="log_alarm_skipped" tools:ignore="PluralsCandidate">Alarm %1$d skipped</string>
+    <string name="log_alarm_rang" tools:ignore="PluralsCandidate">Alarm %1$d rang</string>
+    <string name="log_alarm_rang_again" tools:ignore="PluralsCandidate">Alarm %1$d rang again, after snooze</string>
+    <string name="log_alarm_stopped_button">Alarm stopped by button</string>
+    <string name="log_alarm_stopped_itself">Alarm stopped by itself</string>
+    <plurals name="log_button_touched">
+        <item quantity="one">The button was touched %d time while ringing</item>
+        <item quantity="other">The button was touched %d times while ringing</item>
+    </plurals>
+    <string name="log_all_alarms_on">All alarms on</string>
+    <string name="log_all_alarms_off">All alarms off</string>
+    <string name="log_bluetooth_on">Bluetooth on</string>
+    <string name="log_bluetooth_off">Bluetooth off</string>
+    <string name="log_reason_button">button</string>
+    <string name="log_reason_5min">5 min after start</string>
+    <string name="log_reason_app">app</string>
+    <string name="log_alarm1_set_button">Alarm 1 set to %1$s by button</string>
+    <string name="log_time_set_button">Time set by button to %1$s</string>
+    <string name="log_time_from_phone">Time set from the phone (clock was %1$d s off)</string>
+    <string name="log_self_corrected">Clock corrected itself by %1$s s</string>
+    <string name="log_factory_reset">Factory reset</string>
+    <plurals name="log_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="log_snooze_settings_on">Snooze settings: new alarms on, %1$s</string>
+    <string name="log_snooze_settings_off">Snooze settings: new alarms off, %1$s</string>
+    <string name="log_alarm1_snooze_on">Alarm 1 snooze on by button</string>
+    <string name="log_alarm1_snooze_off">Alarm 1 snooze off by button</string>
+    <string name="log_alarm_off_app" tools:ignore="PluralsCandidate">Alarm %1$d turned off from the app</string>
+    <string name="log_alarm_set_app">Alarm set from the app to %1$s</string>
+    <string name="log_setting_changed">Setting changed from the app</string>
+    <string name="log_history_on">History on</string>
+    <string name="log_history_off">History off</string>
+    <string name="log_ring_found_again">Ringtone found again after a restart</string>
+    <string name="log_ring_taken_over">Ringtone from the original firmware taken over</string>
+    <string name="log_ring_repaired_after_original">Ringtone repaired after the original firmware</string>
+    <string name="log_rang_on_request">Rang on request (Home Assistant)</string>
+    <string name="log_summer_time">Moved to summer time</string>
+    <string name="log_winter_time">Moved to winter time</string>
+    <string name="log_ring_late">The ringtone\'s sound came late (%1$s s · %2$s)</string>
+    <string name="log_ended_two_clicks">Alarm ended by two clicks</string>
+    <string name="log_end_beeped">Beeped: the alarm has ended</string>
+    <string name="log_ended_hold">Alarm ended by holding the button</string>
+    <string name="log_pin_off">PIN turned off</string>
+    <string name="log_pin_set">PIN set</string>
+    <string name="log_pin_wrong">Wrong PIN entered</string>
+    <string name="log_digit_darkness">Digit darkness changed (%1$s)</string>
+    <string name="log_darkness_normal">normal</string>
+    <string name="log_darkness_darker">darker</string>
+    <string name="log_darkness_darkest">darkest</string>
+    <string name="log_beeped_instead">Beeped instead of the ringtone (%1$s)</string>
+    <string name="log_beep_no_memory">memory not found</string>
+    <string name="log_beep_no_ringtone">no ringtone stored</string>
+    <string name="log_beep_memory_busy">memory busy</string>
+    <string name="log_beep_unreadable">ringtone not readable</string>
+    <string name="log_beep_damaged">ringtone damaged</string>
+    <string name="log_update_started">Firmware update started</string>
+    <string name="log_update_not_finished">Firmware update did not finish</string>
+    <string name="log_event">Event %1$d (%2$d, %3$d)</string>
+</resources>

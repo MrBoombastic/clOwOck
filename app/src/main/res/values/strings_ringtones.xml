@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ringtone page -->
+    <string name="ringtones_title">Ringtone</string>
+    <string name="ringtones_on_clock">On the clock</string>
+    <string name="ringtones_back_up">Back up to the phone</string>
+    <string name="ringtones_back_up_desc">Keep a copy of the clock\'s ringtone in your folder</string>
+    <string name="ringtones_ready_made_on_clock">The clock has a ready-made ringtone</string>
+    <string name="ringtones_choose_song">Choose a song</string>
+    <string name="ringtones_from_phone">From the phone</string>
+    <string name="ringtones_mine">My ringtones</string>
+    <string name="ringtones_mine_empty">Ringtones you save appear here</string>
+    <string name="ringtones_folder">Folder</string>
+    <string name="ringtones_folder_not_chosen">Not chosen</string>
+    <string name="ringtones_folder_not_found">Not found. Choose it again</string>
+    <string name="ringtones_ready_made">Ready-made</string>
+    <string name="ringtones_current">On the clock now</string>
+    <string name="ringtones_play">Play</string>
+    <string name="ringtones_stop">Stop</string>
+    <string name="ringtones_send_ask">Send to the clock?</string>
+    <string name="ringtones_send">Send</string>
+    <string name="ringtones_send_to_clock">Send to the clock</string>
+    <string name="ringtones_rename">Rename</string>
+    <string name="ringtones_share">Share</string>
+    <string name="ringtones_delete">Delete</string>
+    <string name="ringtones_delete_ask">Delete from the phone?</string>
+    <string name="ringtones_saved">Saved</string>
+    <string name="ringtones_not_saved">It wasn\'t saved</string>
+    <string name="ringtones_damaged">This file is damaged</string>
+    <string name="ringtones_failed">It didn\'t work</string>
+    <string name="ringtones_no_format">This clock can\'t play its format</string>
+    <string name="ringtones_too_long_for_clock">Too long for this clock</string>
+    <string name="ringtones_copying">Copying the ringtone…</string>
+    <string name="ringtones_saving">Saving…</string>
+    <string name="ringtones_no_own">The clock has no ringtone of your own</string>
+    <string name="ringtones_not_copied">It wasn\'t saved. Try again closer to the clock</string>
+    <string name="ringtones_unnamed">Ringtone</string>
+    <string name="ringtones_length_format">%1$s · %2$s</string>
+
+    <!-- Choosing a part of a song -->
+    <string name="ringtones_trim_title">Choose a part</string>
+    <string name="ringtones_trim_start_here">Start here</string>
+    <string name="ringtones_trim_end_here">End here</string>
+    <string name="ringtones_trim_start">Start</string>
+    <string name="ringtones_trim_end">End</string>
+    <string name="ringtones_trim_of_max">of %1$s</string>
+    <string name="ringtones_trim_used">%1$d%% used</string>
+    <string name="ringtones_trim_too_long">Too long. Up to %1$s</string>
+    <string name="ringtones_trim_sending_time">Sending to the clock: about %1$s</string>
+    <string name="ringtones_trim_example">For example %1$s</string>
+    <string name="ringtones_format">Sound format</string>
+    <string name="ringtones_format_automatic">Automatic</string>
+    <string name="ringtones_format_automatic_value">Automatic · %1$s</string>
+    <string name="ringtones_format_best">The best that fits</string>
+    <string name="ringtones_format_up_to">Up to %1$s</string>
+    <string name="ringtones_channel_mono">Mono (left + right)</string>
+    <string name="ringtones_channel_left">Left</string>
+    <string name="ringtones_channel_right">Right</string>
+    <plurals name="ringtones_about_seconds">
+        <item quantity="one">%d sec</item>
+        <item quantity="other">%d sec</item>
+    </plurals>
+    <plurals name="ringtones_about_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+</resources>

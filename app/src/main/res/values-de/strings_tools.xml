@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Updates and backup (ClockToolsScreen) and the clock's event log. -->
+<resources>
+    <!-- General -->
+    <string name="tools_clock_busy">Der Wecker ist beschäftigt. Versuchen Sie es gleich noch einmal.</string>
+    <string name="tools_action_failed_fmt">%1$s: %2$s</string>
+    <string name="tools_label_then_text">%1$s.\n\n%2$s</string>
+    <string name="tools_needs_connection">Verbindung erforderlich</string>
+    <string name="tools_start">Starten</string>
+    <string name="tools_action_read_status">Status auslesen</string>
+
+    <!-- Firmware -->
+    <string name="tools_group_firmware">Firmware</string>
+    <string name="tools_clock_firmware">Wecker-Firmware</string>
+    <string name="tools_fw_original">Original</string>
+    <string name="tools_fw_not_connected">Nicht verbunden</string>
+    <string name="tools_fw_modified">Modifiziert</string>
+    <string name="tools_fw_modified_test">Modifiziert · Testversion</string>
+    <string name="tools_fw_modified_version">Modifiziert · Version %1$s</string>
+    <string name="tools_fw_kind_modified">Ein Wecker-Update</string>
+    <string name="tools_fw_kind_original">Die originale Qingping-Software</string>
+
+    <!-- Full backup -->
+    <string name="tools_backup">Firmware sichern</string>
+    <string name="tools_backup_confirm_text">Dauert ein paar Minuten. Der Wecker läuft weiter; lassen Sie das Telefon in der Nähe.</string>
+    <string name="tools_backing_up">Wird gesichert…</string>
+    <string name="tools_backup_ready">Sicherung fertig. Wählen Sie den Speicherort.</string>
+    <string name="tools_backup_saved">Firmware-Sicherung gespeichert</string>
+    <string name="tools_backup_not_saved">Die Sicherung wurde nicht gespeichert</string>
+    <string name="tools_backup_failed">Die Sicherung wurde nicht abgeschlossen; der Wecker funktioniert wie bisher. Versuchen Sie es näher am Wecker erneut.</string>
+
+    <!-- Install from a file -->
+    <string name="tools_install_file">Firmware aus Datei installieren</string>
+    <string name="tools_install_file_desc">Auch aus einer vollständigen Sicherung</string>
+    <string name="tools_backup_no_firmware">In dieser Sicherung wurde keine vollständige Wecker-Firmware gefunden</string>
+    <string name="tools_not_firmware">Diese Datei ist keine Firmware für diesen Wecker</string>
+    <string name="tools_fw_from_backup">, aus einer vollständigen Sicherung. Nur die Firmware wird wiederhergestellt; Alarme und Einstellungen bleiben unverändert</string>
+    <string name="tools_fw_other_version">. Nicht die Version, die mit dieser App geliefert wird. Bei einer älteren Version können PIN, Klingelton und Einstellungen verloren gehen</string>
+    <string name="tools_file_is_original">Diese Datei enthält die Original-Firmware, und der Wecker hat sie bereits</string>
+
+    <!-- Install / update the modified firmware -->
+    <string name="tools_update_to">Auf Version %1$s aktualisieren</string>
+    <string name="tools_install_plus">Modifizierte Firmware installieren</string>
+    <string name="tools_installed_test">Installiert: eine Testversion</string>
+    <string name="tools_installed_version">Installiert: Version %1$s</string>
+    <string name="tools_up_to_date">Aktuell</string>
+    <string name="tools_version">Version %1$s</string>
+    <string name="tools_plus_firmware_version">Modifizierte Firmware, Version %1$s</string>
+    <string name="tools_update_confirm_title">Dieses Update installieren?</string>
+    <string name="tools_update_confirm_text">Lassen Sie das Telefon neben dem Wecker und den Bildschirm eingeschaltet. Danach startet der Wecker neu.</string>
+    <string name="tools_install">Installieren</string>
+    <string name="tools_updated_connected">Wecker aktualisiert und verbunden</string>
+    <string name="tools_update_sent">Update gesendet. Verbinden Sie erneut, wenn der Wecker die Uhrzeit anzeigt.</string>
+    <string name="tools_update_stopped">Die Übertragung wurde unterbrochen. Der Wecker behält seine aktuelle Firmware. Versuchen Sie es gleich noch einmal.</string>
+    <string name="tools_update_failed">Update fehlgeschlagen: %1$s</string>
+
+    <!-- Install over the original firmware -->
+    <string name="tools_activate_title">Modifizierte Firmware installieren?</string>
+    <string name="tools_activate_text">1. Schließen Sie die Qingping-App.\n2. Halten Sie die obere Taste am Wecker 2–3 Sekunden lang gedrückt.\n3. Tippen Sie sofort auf „Starten“.\n\nDie Originalsoftware bleibt auf dem Wecker gespeichert. Lassen Sie das Telefon in der Nähe und den Bildschirm eingeschaltet.</string>
+    <string name="tools_activate_connected">Installiert und verbunden</string>
+    <string name="tools_activate_sent">Gesendet. Verbinden Sie erneut, wenn der Wecker die Uhrzeit anzeigt.</string>
+    <string name="tools_pairing_refused">Der Wecker hat die Verbindung nicht angenommen. Halten Sie seine Taste 2–3 Sekunden lang gedrückt, bis das Bluetooth-Symbol blinkt, und tippen Sie sofort auf „Starten“.</string>
+    <string name="tools_already_modified">Der Wecker hat bereits die modifizierte Firmware. Verbinden Sie sich zuerst und aktualisieren Sie dann.</string>
+    <string name="tools_activate_stopped">Die Übertragung wurde unterbrochen. Der Wecker behält die Original-Firmware. Halten Sie seine Taste erneut 2–3 Sekunden lang gedrückt und tippen Sie dann auf „Starten“.</string>
+    <string name="tools_failed">Fehlgeschlagen: %1$s</string>
+
+    <!-- Back to the original firmware -->
+    <string name="tools_return_original">Zur Original-Firmware zurückkehren</string>
+    <string name="tools_already_original">Bereits original</string>
+    <string name="tools_return">Zurückkehren</string>
+    <string name="tools_original_ring_text">Die Original-Firmware unterstützt Ihren Klingelton nicht. Jetzt durch einen unterstützten ersetzen?</string>
+    <string name="tools_dont_change">Nicht ändern</string>
+    <string name="tools_change">Ändern</string>
+    <string name="tools_downloading_original">Original-Firmware wird heruntergeladen…</string>
+    <string name="tools_original_download_failed">Die Original-Firmware konnte nicht von Qingping heruntergeladen werden. Prüfen Sie die Internetverbindung und versuchen Sie es erneut. Am Wecker wurde nichts geändert.</string>
+    <string name="tools_original_done">Fertig. Auf dem Wecker läuft die Originalsoftware. Zum Verbinden: Halten Sie die Taste am Wecker 2 Sekunden lang gedrückt, bis das Bluetooth-Symbol blinkt, und tippen Sie dann auf „Verbinden“.</string>
+    <string name="tools_original_not_found">Gesendet, aber der Wecker wurde noch nicht gefunden. Wenn seine Anzeige keine Uhrzeit zeigt, nehmen Sie beide Batterien für 10 Sekunden heraus und setzen Sie sie wieder ein.</string>
+    <string name="tools_ring_not_replaced">Der Klingelton konnte nicht ersetzt werden. Der Wecker behält die modifizierte Firmware. Gehen Sie mit dem Telefon näher heran und versuchen Sie es erneut.</string>
+    <string name="tools_original_failed">Installation nicht möglich. Der Wecker behält die modifizierte Firmware.</string>
+
+    <!-- Settings and alarms -->
+    <string name="tools_group_settings">Einstellungen und Alarme</string>
+    <string name="tools_save_file">In Datei speichern</string>
+    <string name="tools_restore_file">Aus Datei wiederherstellen</string>
+    <string name="tools_action_save_settings">Kopie der Einstellungen speichern</string>
+    <string name="tools_action_restore_settings">Einstellungen wiederherstellen</string>
+    <string name="tools_settings_saved">Einstellungen gespeichert</string>
+    <string name="tools_not_settings_file">Dies ist keine von dieser App gespeicherte Einstellungsdatei. Nichts wurde geändert.</string>
+    <string name="tools_restored">Einstellungen und Alarme wiederhergestellt</string>
+    <string name="tools_restored_alarms_off">Einstellungen und Alarme wiederhergestellt. Hinweis: In dieser Datei sind alle Alarme aus, daher klingelt keiner.</string>
+
+    <!-- The clock's event log -->
+    <string name="log_started">Wecker gestartet</string>
+    <string name="log_started_bt_5min">Bluetooth nach 5 Min. aus</string>
+    <string name="log_settings_empty">Einstellungsspeicher war leer</string>
+    <string name="log_settings_other">Einstellungen einer anderen Version</string>
+    <string name="log_settings_repaired">Einstellungen repariert</string>
+    <string name="log_settings_renewed">Einstellungsspeicher einmal erneuert</string>
+    <string name="log_alarm_skipped">Alarm %1$d ausgesetzt</string>
+    <string name="log_alarm_rang">Alarm %1$d hat geklingelt</string>
+    <string name="log_alarm_rang_again">Alarm %1$d hat nach dem Schlummern erneut geklingelt</string>
+    <string name="log_alarm_stopped_button">Alarm per Taste gestoppt</string>
+    <string name="log_alarm_stopped_itself">Alarm von selbst beendet</string>
+    <plurals name="log_button_touched">
+        <item quantity="one">Die Taste wurde während des Klingelns %d-mal berührt</item>
+        <item quantity="other">Die Taste wurde während des Klingelns %d-mal berührt</item>
+    </plurals>
+    <string name="log_all_alarms_on">Alle Alarme ein</string>
+    <string name="log_all_alarms_off">Alle Alarme aus</string>
+    <string name="log_bluetooth_on">Bluetooth ein</string>
+    <string name="log_bluetooth_off">Bluetooth aus</string>
+    <string name="log_reason_button">Taste</string>
+    <string name="log_reason_5min">5 Min. nach dem Start</string>
+    <string name="log_reason_app">App</string>
+    <string name="log_alarm1_set_button">Alarm 1 per Taste auf %1$s gestellt</string>
+    <string name="log_time_set_button">Zeit per Taste auf %1$s gestellt</string>
+    <string name="log_time_from_phone">Zeit vom Telefon gestellt (Wecker wich um %1$d s ab)</string>
+    <string name="log_self_corrected">Wecker hat sich um %1$s s korrigiert</string>
+    <string name="log_factory_reset">Auf Werkseinstellungen zurückgesetzt</string>
+    <plurals name="log_minutes">
+        <item quantity="one">%d Min.</item>
+        <item quantity="other">%d Min.</item>
+    </plurals>
+    <string name="log_snooze_settings_on">Schlummer-Einstellungen: neue Alarme ein, %1$s</string>
+    <string name="log_snooze_settings_off">Schlummer-Einstellungen: neue Alarme aus, %1$s</string>
+    <string name="log_alarm1_snooze_on">Schlummern für Alarm 1 per Taste eingeschaltet</string>
+    <string name="log_alarm1_snooze_off">Schlummern für Alarm 1 per Taste ausgeschaltet</string>
+    <string name="log_alarm_off_app">Alarm %1$d in der App ausgeschaltet</string>
+    <string name="log_alarm_set_app">Alarm in der App auf %1$s gestellt</string>
+    <string name="log_setting_changed">Einstellung in der App geändert</string>
+    <string name="log_history_on">Verlauf ein</string>
+    <string name="log_history_off">Verlauf aus</string>
+    <string name="log_ring_found_again">Klingelton nach Neustart wiedergefunden</string>
+    <string name="log_ring_taken_over">Klingelton der Original-Firmware übernommen</string>
+    <string name="log_ring_repaired_after_original">Klingelton nach der Original-Firmware repariert</string>
+    <string name="log_rang_on_request">Auf Anforderung geklingelt (Home Assistant)</string>
+    <string name="log_summer_time">Auf Sommerzeit umgestellt</string>
+    <string name="log_winter_time">Auf Winterzeit umgestellt</string>
+    <string name="log_ring_late">Der Ton des Klingeltons kam verspätet (%1$s s · %2$s)</string>
+    <string name="log_ended_two_clicks">Alarm durch zwei Klicks beendet</string>
+    <string name="log_end_beeped">Gepiept: Der Alarm ist beendet</string>
+    <string name="log_ended_hold">Alarm durch Halten der Taste beendet</string>
+    <string name="log_pin_off">PIN ausgeschaltet</string>
+    <string name="log_pin_set">PIN festgelegt</string>
+    <string name="log_pin_wrong">Falsche PIN eingegeben</string>
+    <string name="log_digit_darkness">Dunkelheit der Ziffern geändert (%1$s)</string>
+    <string name="log_darkness_normal">normal</string>
+    <string name="log_darkness_darker">dunkler</string>
+    <string name="log_darkness_darkest">am dunkelsten</string>
+    <string name="log_beeped_instead">Piepton statt Klingelton (%1$s)</string>
+    <string name="log_beep_no_memory">Speicher nicht gefunden</string>
+    <string name="log_beep_no_ringtone">kein Klingelton gespeichert</string>
+    <string name="log_beep_memory_busy">Speicher beschäftigt</string>
+    <string name="log_beep_unreadable">Klingelton nicht lesbar</string>
+    <string name="log_beep_damaged">Klingelton beschädigt</string>
+    <string name="log_update_started">Firmware-Update gestartet</string>
+    <string name="log_update_not_finished">Firmware-Update nicht abgeschlossen</string>
+    <string name="log_event">Ereignis %1$d (%2$d, %3$d)</string>
+</resources>

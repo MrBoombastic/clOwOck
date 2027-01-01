@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ringtone page -->
+    <string name="ringtones_title">Dzwonek</string>
+    <string name="ringtones_on_clock">Na zegarze</string>
+    <string name="ringtones_back_up">Zapisz kopię w telefonie</string>
+    <string name="ringtones_back_up_desc">Zachowaj kopię dzwonka zegara w swoim folderze</string>
+    <string name="ringtones_ready_made_on_clock">Zegar ma gotowy dzwonek</string>
+    <string name="ringtones_choose_song">Wybierz utwór</string>
+    <string name="ringtones_from_phone">Z telefonu</string>
+    <string name="ringtones_mine">Moje dzwonki</string>
+    <string name="ringtones_mine_empty">Tu pojawią się zapisane dzwonki</string>
+    <string name="ringtones_folder">Folder</string>
+    <string name="ringtones_folder_not_chosen">Nie wybrano</string>
+    <string name="ringtones_folder_not_found">Nie znaleziono. Wybierz go ponownie</string>
+    <string name="ringtones_ready_made">Gotowe</string>
+    <string name="ringtones_current">Teraz na zegarze</string>
+    <string name="ringtones_play">Odtwórz</string>
+    <string name="ringtones_stop">Stop</string>
+    <string name="ringtones_send_ask">Wysłać do zegara?</string>
+    <string name="ringtones_send">Wyślij</string>
+    <string name="ringtones_send_to_clock">Wyślij do zegara</string>
+    <string name="ringtones_rename">Zmień nazwę</string>
+    <string name="ringtones_share">Udostępnij</string>
+    <string name="ringtones_delete">Usuń</string>
+    <string name="ringtones_delete_ask">Usunąć z telefonu?</string>
+    <string name="ringtones_saved">Zapisano</string>
+    <string name="ringtones_not_saved">Nie zapisano</string>
+    <string name="ringtones_damaged">Ten plik jest uszkodzony</string>
+    <string name="ringtones_failed">Nie udało się</string>
+    <string name="ringtones_no_format">Ten zegar nie odtwarza tego formatu</string>
+    <string name="ringtones_too_long_for_clock">Za długi dla tego zegara</string>
+    <string name="ringtones_copying">Kopiowanie dzwonka…</string>
+    <string name="ringtones_saving">Zapisywanie…</string>
+    <string name="ringtones_no_own">Na zegarze nie ma własnego dzwonka</string>
+    <string name="ringtones_not_copied">Nie zapisano. Spróbuj ponownie bliżej zegara</string>
+    <string name="ringtones_unnamed">Dzwonek</string>
+    <string name="ringtones_length_format">%1$s · %2$s</string>
+
+    <!-- Choosing a part of a song -->
+    <string name="ringtones_trim_title">Wybierz fragment</string>
+    <string name="ringtones_trim_start_here">Początek tutaj</string>
+    <string name="ringtones_trim_end_here">Koniec tutaj</string>
+    <string name="ringtones_trim_start">Początek</string>
+    <string name="ringtones_trim_end">Koniec</string>
+    <string name="ringtones_trim_of_max">z %1$s</string>
+    <string name="ringtones_trim_used">Wykorzystano %1$d%%</string>
+    <string name="ringtones_trim_too_long">Za długi. Maks. %1$s</string>
+    <string name="ringtones_trim_sending_time">Wysyłanie do zegara: około %1$s</string>
+    <string name="ringtones_trim_example">Na przykład %1$s</string>
+    <string name="ringtones_format">Format dźwięku</string>
+    <string name="ringtones_format_automatic">Automatyczny</string>
+    <string name="ringtones_format_automatic_value">Automatyczny · %1$s</string>
+    <string name="ringtones_format_best">Najlepszy, jaki się zmieści</string>
+    <string name="ringtones_format_up_to">Do %1$s</string>
+    <string name="ringtones_channel_mono">Mono (lewy + prawy)</string>
+    <string name="ringtones_channel_left">Lewy</string>
+    <string name="ringtones_channel_right">Prawy</string>
+    <plurals name="ringtones_about_seconds">
+        <item quantity="one">%d s</item>
+        <item quantity="few">%d s</item>
+        <item quantity="many">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="ringtones_about_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+</resources>

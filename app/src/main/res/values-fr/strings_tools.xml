@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Updates and backup (ClockToolsScreen) and the clock's event log. -->
+<resources>
+    <!-- General -->
+    <string name="tools_clock_busy">Le réveil est occupé. Réessayez dans un instant.</string>
+    <string name="tools_action_failed_fmt">%1$s : %2$s</string>
+    <string name="tools_label_then_text">%1$s.\n\n%2$s</string>
+    <string name="tools_needs_connection">Connexion nécessaire</string>
+    <string name="tools_start">Démarrer</string>
+    <string name="tools_action_read_status">Lire l\'état</string>
+
+    <!-- Firmware -->
+    <string name="tools_group_firmware">Firmware</string>
+    <string name="tools_clock_firmware">Firmware du réveil</string>
+    <string name="tools_fw_original">D\'origine</string>
+    <string name="tools_fw_not_connected">Non connecté</string>
+    <string name="tools_fw_modified">Modifié</string>
+    <string name="tools_fw_modified_test">Modifié · version de test</string>
+    <string name="tools_fw_modified_version">Modifié · version %1$s</string>
+    <string name="tools_fw_kind_modified">Une mise à jour du réveil</string>
+    <string name="tools_fw_kind_original">Le logiciel Qingping d\'origine</string>
+
+    <!-- Full backup -->
+    <string name="tools_backup">Sauvegarder le firmware</string>
+    <string name="tools_backup_confirm_text">Prend quelques minutes. Le réveil continue de fonctionner ; gardez le téléphone à proximité.</string>
+    <string name="tools_backing_up">Sauvegarde…</string>
+    <string name="tools_backup_ready">Sauvegarde terminée. Choisissez où l\'enregistrer.</string>
+    <string name="tools_backup_saved">Sauvegarde du firmware enregistrée</string>
+    <string name="tools_backup_not_saved">La sauvegarde n\'a pas été enregistrée</string>
+    <string name="tools_backup_failed">La sauvegarde ne s\'est pas terminée ; le réveil fonctionne comme avant. Réessayez plus près du réveil.</string>
+
+    <!-- Install from a file -->
+    <string name="tools_install_file">Installer un firmware depuis un fichier</string>
+    <string name="tools_install_file_desc">Aussi depuis une sauvegarde complète</string>
+    <string name="tools_backup_no_firmware">Aucun firmware de réveil complet trouvé dans cette sauvegarde</string>
+    <string name="tools_not_firmware">Ce fichier n\'est pas un firmware pour ce réveil</string>
+    <string name="tools_fw_from_backup">, issu d\'une sauvegarde complète. Seul le firmware est restauré ; les alarmes et les réglages restent tels quels</string>
+    <string name="tools_fw_other_version">. Ce n\'est pas la version fournie avec cette application. Une version plus ancienne peut perdre le PIN, la sonnerie et les réglages</string>
+    <string name="tools_file_is_original">Ce fichier contient le firmware d\'origine, et le réveil l\'a déjà</string>
+
+    <!-- Install / update the modified firmware -->
+    <string name="tools_update_to">Mettre à jour vers la version %1$s</string>
+    <string name="tools_install_plus">Installer le firmware modifié</string>
+    <string name="tools_installed_test">Installé : une version de test</string>
+    <string name="tools_installed_version">Installé : version %1$s</string>
+    <string name="tools_up_to_date">À jour</string>
+    <string name="tools_version">Version %1$s</string>
+    <string name="tools_plus_firmware_version">Firmware modifié, version %1$s</string>
+    <string name="tools_update_confirm_title">Installer cette mise à jour ?</string>
+    <string name="tools_update_confirm_text">Gardez le téléphone près du réveil et l\'écran allumé. Le réveil redémarre une fois terminé.</string>
+    <string name="tools_install">Installer</string>
+    <string name="tools_updated_connected">Réveil mis à jour et connecté</string>
+    <string name="tools_update_sent">Mise à jour envoyée. Reconnectez-vous quand le réveil affiche l\'heure.</string>
+    <string name="tools_update_stopped">Le transfert s\'est arrêté. Le réveil conserve son firmware actuel. Réessayez dans un instant.</string>
+    <string name="tools_update_failed">Échec de la mise à jour : %1$s</string>
+
+    <!-- Install over the original firmware -->
+    <string name="tools_activate_title">Installer le firmware modifié ?</string>
+    <string name="tools_activate_text">1. Fermez l\'application Qingping.\n2. Maintenez le bouton supérieur du réveil pendant 2 à 3 secondes.\n3. Appuyez aussitôt sur Démarrer.\n\nLe logiciel d\'origine reste stocké sur le réveil. Gardez le téléphone à proximité et l\'écran allumé.</string>
+    <string name="tools_activate_connected">Installé et connecté</string>
+    <string name="tools_activate_sent">Envoyé. Reconnectez-vous quand le réveil affiche l\'heure.</string>
+    <string name="tools_pairing_refused">Le réveil n\'a pas accepté la connexion. Maintenez son bouton 2 à 3 secondes jusqu\'à ce que l\'icône Bluetooth clignote, puis appuyez aussitôt sur Démarrer.</string>
+    <string name="tools_already_modified">Le réveil a déjà le firmware modifié. Connectez-vous d\'abord, puis mettez à jour.</string>
+    <string name="tools_activate_stopped">Le transfert s\'est arrêté. Le réveil conserve le firmware d\'origine. Maintenez de nouveau son bouton 2 à 3 secondes, puis appuyez sur Démarrer.</string>
+    <string name="tools_failed">Échec : %1$s</string>
+
+    <!-- Back to the original firmware -->
+    <string name="tools_return_original">Revenir au firmware d\'origine</string>
+    <string name="tools_already_original">Déjà d\'origine</string>
+    <string name="tools_return">Revenir</string>
+    <string name="tools_original_ring_text">Le firmware d\'origine ne prend pas en charge votre sonnerie. La remplacer maintenant par une sonnerie compatible ?</string>
+    <string name="tools_dont_change">Ne pas changer</string>
+    <string name="tools_change">Changer</string>
+    <string name="tools_downloading_original">Téléchargement du firmware d\'origine…</string>
+    <string name="tools_original_download_failed">Impossible de télécharger le firmware d\'origine depuis Qingping. Vérifiez la connexion internet et réessayez. Rien n\'a été modifié sur le réveil.</string>
+    <string name="tools_original_done">Terminé. Le réveil utilise le logiciel d\'origine. Pour vous connecter : maintenez le bouton du réveil 2 secondes jusqu\'à ce que l\'icône Bluetooth clignote, puis appuyez sur Connecter.</string>
+    <string name="tools_original_not_found">Envoyé, mais le réveil n\'a pas encore été trouvé. Si son écran n\'affiche pas l\'heure, retirez les deux piles pendant 10 secondes puis remettez-les.</string>
+    <string name="tools_ring_not_replaced">Impossible de remplacer la sonnerie. Le réveil conserve le firmware modifié. Rapprochez le téléphone et réessayez.</string>
+    <string name="tools_original_failed">Installation impossible. Le réveil conserve le firmware modifié.</string>
+
+    <!-- Settings and alarms -->
+    <string name="tools_group_settings">Réglages et alarmes</string>
+    <string name="tools_save_file">Enregistrer dans un fichier</string>
+    <string name="tools_restore_file">Restaurer depuis un fichier</string>
+    <string name="tools_action_save_settings">Enregistrer une copie des réglages</string>
+    <string name="tools_action_restore_settings">Restaurer les réglages</string>
+    <string name="tools_settings_saved">Réglages enregistrés</string>
+    <string name="tools_not_settings_file">Ce n\'est pas un fichier de réglages enregistré par cette application. Rien n\'a été modifié.</string>
+    <string name="tools_restored">Réglages et alarmes restaurés</string>
+    <string name="tools_restored_alarms_off">Réglages et alarmes restaurés. Remarque : dans ce fichier toutes les alarmes sont désactivées, aucune ne sonnera.</string>
+
+    <!-- The clock's event log -->
+    <string name="log_started">Réveil démarré</string>
+    <string name="log_started_bt_5min">Bluetooth désactivé après 5 min</string>
+    <string name="log_settings_empty">la mémoire des réglages était vide</string>
+    <string name="log_settings_other">réglages d\'une autre version</string>
+    <string name="log_settings_repaired">réglages réparés</string>
+    <string name="log_settings_renewed">mémoire des réglages renouvelée une fois</string>
+    <string name="log_alarm_skipped">Alarme %1$d ignorée</string>
+    <string name="log_alarm_rang">L\'alarme %1$d a sonné</string>
+    <string name="log_alarm_rang_again">L\'alarme %1$d a de nouveau sonné, après répétition</string>
+    <string name="log_alarm_stopped_button">Alarme arrêtée par le bouton</string>
+    <string name="log_alarm_stopped_itself">Alarme arrêtée d\'elle-même</string>
+    <plurals name="log_button_touched">
+        <item quantity="one">Le bouton a été touché %d fois pendant la sonnerie</item>
+        <item quantity="many">Le bouton a été touché %d fois pendant la sonnerie</item>
+        <item quantity="other">Le bouton a été touché %d fois pendant la sonnerie</item>
+    </plurals>
+    <string name="log_all_alarms_on">Toutes les alarmes activées</string>
+    <string name="log_all_alarms_off">Toutes les alarmes désactivées</string>
+    <string name="log_bluetooth_on">Bluetooth activé</string>
+    <string name="log_bluetooth_off">Bluetooth désactivé</string>
+    <string name="log_reason_button">bouton</string>
+    <string name="log_reason_5min">5 min après le démarrage</string>
+    <string name="log_reason_app">application</string>
+    <string name="log_alarm1_set_button">Alarme 1 réglée à %1$s avec le bouton</string>
+    <string name="log_time_set_button">Heure réglée avec le bouton à %1$s</string>
+    <string name="log_time_from_phone">Heure réglée depuis le téléphone (le réveil avait %1$d s d\'écart)</string>
+    <string name="log_self_corrected">Le réveil s\'est corrigé de %1$s s</string>
+    <string name="log_factory_reset">Réinitialisation d\'usine</string>
+    <plurals name="log_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="log_snooze_settings_on">Réglages de répétition : activée pour les nouvelles alarmes, %1$s</string>
+    <string name="log_snooze_settings_off">Réglages de répétition : désactivée pour les nouvelles alarmes, %1$s</string>
+    <string name="log_alarm1_snooze_on">Répétition de l\'alarme 1 activée avec le bouton</string>
+    <string name="log_alarm1_snooze_off">Répétition de l\'alarme 1 désactivée avec le bouton</string>
+    <string name="log_alarm_off_app">Alarme %1$d désactivée depuis l\'application</string>
+    <string name="log_alarm_set_app">Alarme réglée depuis l\'application à %1$s</string>
+    <string name="log_setting_changed">Réglage modifié depuis l\'application</string>
+    <string name="log_history_on">Historique activé</string>
+    <string name="log_history_off">Historique désactivé</string>
+    <string name="log_ring_found_again">Sonnerie retrouvée après un redémarrage</string>
+    <string name="log_ring_taken_over">Sonnerie du firmware d\'origine reprise</string>
+    <string name="log_ring_repaired_after_original">Sonnerie réparée après le firmware d\'origine</string>
+    <string name="log_rang_on_request">A sonné sur demande (Home Assistant)</string>
+    <string name="log_summer_time">Passage à l\'heure d\'été</string>
+    <string name="log_winter_time">Passage à l\'heure d\'hiver</string>
+    <string name="log_ring_late">Le son de la sonnerie est arrivé en retard (%1$s s · %2$s)</string>
+    <string name="log_ended_two_clicks">Alarme terminée par deux clics</string>
+    <string name="log_end_beeped">Bip : l\'alarme est terminée</string>
+    <string name="log_ended_hold">Alarme terminée en maintenant le bouton</string>
+    <string name="log_pin_off">PIN désactivé</string>
+    <string name="log_pin_set">PIN défini</string>
+    <string name="log_pin_wrong">PIN incorrect saisi</string>
+    <string name="log_digit_darkness">Noirceur des chiffres modifiée (%1$s)</string>
+    <string name="log_darkness_normal">normale</string>
+    <string name="log_darkness_darker">plus foncée</string>
+    <string name="log_darkness_darkest">la plus foncée</string>
+    <string name="log_beeped_instead">Bip à la place de la sonnerie (%1$s)</string>
+    <string name="log_beep_no_memory">mémoire introuvable</string>
+    <string name="log_beep_no_ringtone">aucune sonnerie enregistrée</string>
+    <string name="log_beep_memory_busy">mémoire occupée</string>
+    <string name="log_beep_unreadable">sonnerie illisible</string>
+    <string name="log_beep_damaged">sonnerie endommagée</string>
+    <string name="log_update_started">Mise à jour du firmware lancée</string>
+    <string name="log_update_not_finished">La mise à jour du firmware n\'a pas abouti</string>
+    <string name="log_event">Événement %1$d (%2$d, %3$d)</string>
+</resources>

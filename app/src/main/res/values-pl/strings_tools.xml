@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Updates and backup (ClockToolsScreen) and the clock's event log. -->
+<resources>
+    <!-- General -->
+    <string name="tools_clock_busy">Zegar jest zajęty. Spróbuj ponownie za chwilę.</string>
+    <string name="tools_action_failed_fmt">%1$s: %2$s</string>
+    <string name="tools_label_then_text">%1$s.\n\n%2$s</string>
+    <string name="tools_needs_connection">Wymaga połączenia</string>
+    <string name="tools_start">Start</string>
+    <string name="tools_action_read_status">Odczyt stanu</string>
+
+    <!-- Firmware -->
+    <string name="tools_group_firmware">Oprogramowanie</string>
+    <string name="tools_clock_firmware">Oprogramowanie zegara</string>
+    <string name="tools_fw_original">Oryginalne</string>
+    <string name="tools_fw_not_connected">Brak połączenia</string>
+    <string name="tools_fw_modified">Zmodyfikowane</string>
+    <string name="tools_fw_modified_test">Zmodyfikowane · wersja testowa</string>
+    <string name="tools_fw_modified_version">Zmodyfikowane · wersja %1$s</string>
+    <string name="tools_fw_kind_modified">Aktualizacja zegara</string>
+    <string name="tools_fw_kind_original">Oryginalne oprogramowanie Qingping</string>
+
+    <!-- Full backup -->
+    <string name="tools_backup">Kopia zapasowa oprogramowania</string>
+    <string name="tools_backup_confirm_text">Trwa kilka minut. Zegar działa dalej; trzymaj telefon blisko.</string>
+    <string name="tools_backing_up">Tworzenie kopii…</string>
+    <string name="tools_backup_ready">Kopia gotowa. Wybierz, gdzie ją zapisać.</string>
+    <string name="tools_backup_saved">Zapisano kopię oprogramowania</string>
+    <string name="tools_backup_not_saved">Kopia nie została zapisana</string>
+    <string name="tools_backup_failed">Tworzenie kopii nie zostało ukończone; zegar działa jak wcześniej. Spróbuj ponownie bliżej zegara.</string>
+
+    <!-- Install from a file -->
+    <string name="tools_install_file">Zainstaluj oprogramowanie z pliku</string>
+    <string name="tools_install_file_desc">Także z pełnej kopii zapasowej</string>
+    <string name="tools_backup_no_firmware">W tej kopii nie znaleziono kompletnego oprogramowania zegara</string>
+    <string name="tools_not_firmware">Ten plik nie zawiera oprogramowania dla tego zegara</string>
+    <string name="tools_fw_from_backup">, z pełnej kopii zapasowej. Przywrócone zostanie tylko oprogramowanie; alarmy i ustawienia pozostaną bez zmian</string>
+    <string name="tools_fw_other_version">. To nie jest wersja dołączona do tej aplikacji. Przy starszej wersji można utracić PIN, dzwonek i ustawienia</string>
+    <string name="tools_file_is_original">Ten plik zawiera oryginalne oprogramowanie, które zegar już ma</string>
+
+    <!-- Install / update the modified firmware -->
+    <string name="tools_update_to">Aktualizuj do wersji %1$s</string>
+    <string name="tools_install_plus">Zainstaluj zmodyfikowane oprogramowanie</string>
+    <string name="tools_installed_test">Zainstalowano: wersja testowa</string>
+    <string name="tools_installed_version">Zainstalowano: wersja %1$s</string>
+    <string name="tools_up_to_date">Aktualne</string>
+    <string name="tools_version">Wersja %1$s</string>
+    <string name="tools_plus_firmware_version">Zmodyfikowane oprogramowanie, wersja %1$s</string>
+    <string name="tools_update_confirm_title">Zainstalować tę aktualizację?</string>
+    <string name="tools_update_confirm_text">Trzymaj telefon przy zegarze i nie wyłączaj ekranu. Po zakończeniu zegar uruchomi się ponownie.</string>
+    <string name="tools_install">Zainstaluj</string>
+    <string name="tools_updated_connected">Zegar zaktualizowany i połączony</string>
+    <string name="tools_update_sent">Aktualizacja wysłana. Połącz ponownie, gdy zegar pokaże godzinę.</string>
+    <string name="tools_update_stopped">Przesyłanie przerwane. Zegar zachowuje obecne oprogramowanie. Spróbuj ponownie za chwilę.</string>
+    <string name="tools_update_failed">Aktualizacja nie powiodła się: %1$s</string>
+
+    <!-- Install over the original firmware -->
+    <string name="tools_activate_title">Zainstalować zmodyfikowane oprogramowanie?</string>
+    <string name="tools_activate_text">1. Zamknij aplikację Qingping.\n2. Przytrzymaj górny przycisk zegara przez 2–3 sekundy.\n3. Od razu stuknij Start.\n\nOryginalne oprogramowanie pozostaje zapisane w zegarze. Trzymaj telefon blisko i nie wyłączaj ekranu.</string>
+    <string name="tools_activate_connected">Zainstalowano i połączono</string>
+    <string name="tools_activate_sent">Wysłano. Połącz ponownie, gdy zegar pokaże godzinę.</string>
+    <string name="tools_pairing_refused">Zegar nie przyjął połączenia. Przytrzymaj jego przycisk przez 2–3 sekundy, aż ikona Bluetooth zacznie migać, i od razu stuknij Start.</string>
+    <string name="tools_already_modified">Zegar ma już zmodyfikowane oprogramowanie. Najpierw się z nim połącz, potem zaktualizuj.</string>
+    <string name="tools_activate_stopped">Przesyłanie przerwane. Zegar zachowuje oryginalne oprogramowanie. Ponownie przytrzymaj jego przycisk przez 2–3 sekundy i stuknij Start.</string>
+    <string name="tools_failed">Nie udało się: %1$s</string>
+
+    <!-- Back to the original firmware -->
+    <string name="tools_return_original">Przywróć oryginalne oprogramowanie</string>
+    <string name="tools_already_original">Już oryginalne</string>
+    <string name="tools_return">Przywróć</string>
+    <string name="tools_original_ring_text">Oryginalne oprogramowanie nie obsługuje obecnego dzwonka. Zmienić go teraz na obsługiwany?</string>
+    <string name="tools_dont_change">Nie zmieniaj</string>
+    <string name="tools_change">Zmień</string>
+    <string name="tools_downloading_original">Pobieranie oryginalnego oprogramowania…</string>
+    <string name="tools_original_download_failed">Nie udało się pobrać oryginalnego oprogramowania z Qingping. Sprawdź połączenie z internetem i spróbuj ponownie. W zegarze nic nie zmieniono.</string>
+    <string name="tools_original_done">Gotowe. Zegar działa na oryginalnym oprogramowaniu. Aby połączyć: przytrzymaj przycisk zegara przez 2 sekundy, aż ikona Bluetooth zacznie migać, i stuknij Połącz.</string>
+    <string name="tools_original_not_found">Wysłano, ale zegara jeszcze nie znaleziono. Jeśli jego ekran nie pokazuje godziny, wyjmij obie baterie na 10 sekund i włóż je z powrotem.</string>
+    <string name="tools_ring_not_replaced">Nie udało się wymienić dzwonka. Zegar zachowuje zmodyfikowane oprogramowanie. Przybliż telefon i spróbuj ponownie.</string>
+    <string name="tools_original_failed">Nie udało się zainstalować. Zegar zachowuje zmodyfikowane oprogramowanie.</string>
+
+    <!-- Settings and alarms -->
+    <string name="tools_group_settings">Ustawienia i alarmy</string>
+    <string name="tools_save_file">Zapisz do pliku</string>
+    <string name="tools_restore_file">Przywróć z pliku</string>
+    <string name="tools_action_save_settings">Zapis kopii ustawień</string>
+    <string name="tools_action_restore_settings">Przywracanie ustawień</string>
+    <string name="tools_settings_saved">Ustawienia zapisane</string>
+    <string name="tools_not_settings_file">To nie jest plik ustawień zapisany przez tę aplikację. Nic nie zmieniono.</string>
+    <string name="tools_restored">Przywrócono ustawienia i alarmy</string>
+    <string name="tools_restored_alarms_off">Przywrócono ustawienia i alarmy. Uwaga: w tym pliku wszystkie alarmy są wyłączone, więc żaden nie zadzwoni.</string>
+
+    <!-- The clock's event log -->
+    <string name="log_started">Zegar uruchomiony</string>
+    <string name="log_started_bt_5min">Bluetooth wyłączany po 5 min</string>
+    <string name="log_settings_empty">pamięć ustawień była pusta</string>
+    <string name="log_settings_other">ustawienia innej wersji</string>
+    <string name="log_settings_repaired">ustawienia naprawione</string>
+    <string name="log_settings_renewed">pamięć ustawień odnowiona jednorazowo</string>
+    <string name="log_alarm_skipped">Pominięto alarm %1$d</string>
+    <string name="log_alarm_rang">Alarm %1$d zadzwonił</string>
+    <string name="log_alarm_rang_again">Alarm %1$d zadzwonił ponownie, po drzemce</string>
+    <string name="log_alarm_stopped_button">Alarm zatrzymany przyciskiem</string>
+    <string name="log_alarm_stopped_itself">Alarm zatrzymał się sam</string>
+    <plurals name="log_button_touched">
+        <item quantity="one">Przycisk został dotknięty %d raz podczas dzwonienia</item>
+        <item quantity="few">Przycisk został dotknięty %d razy podczas dzwonienia</item>
+        <item quantity="many">Przycisk został dotknięty %d razy podczas dzwonienia</item>
+        <item quantity="other">Przycisk został dotknięty %d razy podczas dzwonienia</item>
+    </plurals>
+    <string name="log_all_alarms_on">Wszystkie alarmy włączone</string>
+    <string name="log_all_alarms_off">Wszystkie alarmy wyłączone</string>
+    <string name="log_bluetooth_on">Bluetooth włączony</string>
+    <string name="log_bluetooth_off">Bluetooth wyłączony</string>
+    <string name="log_reason_button">przycisk</string>
+    <string name="log_reason_5min">5 min po uruchomieniu</string>
+    <string name="log_reason_app">aplikacja</string>
+    <string name="log_alarm1_set_button">Alarm 1 ustawiony przyciskiem na %1$s</string>
+    <string name="log_time_set_button">Czas ustawiony przyciskiem na %1$s</string>
+    <string name="log_time_from_phone">Czas ustawiony z telefonu (różnica zegara: %1$d s)</string>
+    <string name="log_self_corrected">Zegar skorygował się sam o %1$s s</string>
+    <string name="log_factory_reset">Przywrócenie ustawień fabrycznych</string>
+    <plurals name="log_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="log_snooze_settings_on">Ustawienia drzemki: w nowych alarmach włączona, %1$s</string>
+    <string name="log_snooze_settings_off">Ustawienia drzemki: w nowych alarmach wyłączona, %1$s</string>
+    <string name="log_alarm1_snooze_on">Drzemka alarmu 1 włączona przyciskiem</string>
+    <string name="log_alarm1_snooze_off">Drzemka alarmu 1 wyłączona przyciskiem</string>
+    <string name="log_alarm_off_app">Alarm %1$d wyłączony z aplikacji</string>
+    <string name="log_alarm_set_app">Alarm ustawiony z aplikacji na %1$s</string>
+    <string name="log_setting_changed">Zmieniono ustawienie z aplikacji</string>
+    <string name="log_history_on">Historia włączona</string>
+    <string name="log_history_off">Historia wyłączona</string>
+    <string name="log_ring_found_again">Dzwonek odnaleziony ponownie po restarcie</string>
+    <string name="log_ring_taken_over">Przejęto dzwonek z oryginalnego oprogramowania</string>
+    <string name="log_ring_repaired_after_original">Dzwonek naprawiony po oryginalnym oprogramowaniu</string>
+    <string name="log_rang_on_request">Zadzwonił na żądanie (Home Assistant)</string>
+    <string name="log_summer_time">Przejście na czas letni</string>
+    <string name="log_winter_time">Przejście na czas zimowy</string>
+    <string name="log_ring_late">Dźwięk dzwonka pojawił się z opóźnieniem (%1$s s · %2$s)</string>
+    <string name="log_ended_two_clicks">Alarm zakończony dwoma kliknięciami</string>
+    <string name="log_end_beeped">Sygnał: alarm zakończony</string>
+    <string name="log_ended_hold">Alarm zakończony przytrzymaniem przycisku</string>
+    <string name="log_pin_off">PIN wyłączony</string>
+    <string name="log_pin_set">PIN ustawiony</string>
+    <string name="log_pin_wrong">Wpisano błędny PIN</string>
+    <string name="log_digit_darkness">Zmieniono ciemność cyfr (%1$s)</string>
+    <string name="log_darkness_normal">normalna</string>
+    <string name="log_darkness_darker">ciemniejsza</string>
+    <string name="log_darkness_darkest">najciemniejsza</string>
+    <string name="log_beeped_instead">Sygnał zamiast dzwonka (%1$s)</string>
+    <string name="log_beep_no_memory">nie znaleziono pamięci</string>
+    <string name="log_beep_no_ringtone">brak zapisanego dzwonka</string>
+    <string name="log_beep_memory_busy">pamięć zajęta</string>
+    <string name="log_beep_unreadable">nie można odczytać dzwonka</string>
+    <string name="log_beep_damaged">dzwonek uszkodzony</string>
+    <string name="log_update_started">Rozpoczęto aktualizację oprogramowania</string>
+    <string name="log_update_not_finished">Aktualizacja oprogramowania nie została ukończona</string>
+    <string name="log_event">Zdarzenie %1$d (%2$d, %3$d)</string>
+</resources>

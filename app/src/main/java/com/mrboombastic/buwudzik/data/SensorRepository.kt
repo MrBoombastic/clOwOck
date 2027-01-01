@@ -146,6 +146,9 @@ class SensorRepository(
                 readPersistedRawBattery()
             }
         }
+        if (data.battery in 0..100) try {
+            ReadingEvents.onBattery(context, mac, data.battery, resolveBatteryType())
+        } catch (e: Exception) { AppLogger.w(TAG, "battery alert: ${e.message}") }
         return persistSensorData(data, rawBattery)
     }
 
@@ -156,7 +159,16 @@ class SensorRepository(
         persistSensorData(data, readPersistedRawBattery())
 
     private fun persistSensorData(data: SensorData, rawBattery: Int): SensorData {
-        val correctedBattery = BluetoothUtils.correctBatteryLevel(rawBattery, resolveBatteryType())
+        val type = resolveBatteryType()
+        val before = if (data.batteryMv < 0) 0.0 else prefs.getFloat("${p}battery_mv", 0f).toDouble()
+        var mv = before
+        val correctedBattery = if (data.batteryMv in 1500..4000) {
+            mv = BatteryLevel.smooth(before, data.batteryMv)
+            val shown = prefs.getInt("${p}battery", -1).takeIf { before > 0 && it >= 0 }
+            BatteryLevel.steady(shown, BatteryLevel.percent(mv, type)).also {
+                if (it != shown) AppLogger.i(TAG, "battery: $it% (before $shown), ${mv.toInt()} mV, now ${data.batteryMv} mV") }
+        } else if (before > 0) prefs.getInt("${p}battery", 0) // nothing new about the battery in this message
+        else BluetoothUtils.correctBatteryLevel(rawBattery, type)
         val correctedData = data.copy(battery = correctedBattery)
 
         prefs.edit(commit = true) {
@@ -164,12 +176,14 @@ class SensorRepository(
             putFloat("${p}humidity", correctedData.humidity.toFloat())
             putInt("${p}$KEY_BATTERY_RAW", rawBattery)
             putInt("${p}battery", correctedData.battery)
+            putFloat("${p}battery_mv", mv.toFloat()) // 0 = the clock tells only a percentage
             putInt("${p}rssi", correctedData.rssi)
             putString("${p}name", correctedData.name)
             putString("${p}mac_address", correctedData.macAddress)
             putLong("${p}timestamp", System.currentTimeMillis())
             putBoolean("${p}has_error", false)
         }
+        try { ReadingEvents.onReading(context, correctedData) } catch (e: Exception) { AppLogger.w(TAG, "alerts: ${e.message}") }
 
         return correctedData
     }
@@ -181,7 +195,8 @@ class SensorRepository(
     fun reapplyBatteryCorrection(): SensorData? {
         if (!prefs.contains("${p}temp")) return null
         val raw = readPersistedRawBattery()
-        val corrected = BluetoothUtils.correctBatteryLevel(raw, resolveBatteryType())
+        val mv = prefs.getFloat("${p}battery_mv", 0f).toDouble()
+        val corrected = if (mv > 0) BatteryLevel.percent(mv, resolveBatteryType()) else BluetoothUtils.correctBatteryLevel(raw, resolveBatteryType())
         prefs.edit(commit = true) { putInt("${p}battery", corrected) }
         return getSensorData()
     }

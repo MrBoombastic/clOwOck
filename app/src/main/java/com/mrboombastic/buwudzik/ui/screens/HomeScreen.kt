@@ -27,6 +27,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ExitToApp
+import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.filled.Alarm
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.DevicesOther
@@ -712,14 +713,19 @@ fun Dashboard(
                         modifier = Modifier.padding(bottom = 8.dp)
                     )
                 }
+                val tempF =
+                    remember { com.mrboombastic.buwudzik.data.SettingsRepository(context).tempF }
                 Text(
                     text = "${
                         String.format(
                             LocalLocale.current.platformLocale,
                             "%.1f",
-                            sensorData.temperature
+                            com.mrboombastic.buwudzik.data.TempUnits.show(
+                                sensorData.temperature,
+                                tempF
+                            )
                         )
-                    }°C",
+                    }${com.mrboombastic.buwudzik.data.TempUnits.symbol(tempF)}",
                     fontSize = 64.sp,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.primary
@@ -778,8 +784,15 @@ fun Dashboard(
                         modifier = Modifier.fillMaxWidth(0.9f),
                         arrangementH = Arrangement.Center
                     )
-
-                    Spacer(modifier = Modifier.height(8.dp))
+                    Text(
+                        text = stringResource(R.string.home_not_connecting_hint),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .fillMaxWidth(0.9f)
+                            .padding(vertical = 12.dp)
+                    )
                 }
                 ShareDeviceButton(
                     navController = navController,
@@ -792,10 +805,20 @@ fun Dashboard(
                     modifier = Modifier.fillMaxWidth(0.9f),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
+                    HomeClockSection(
+                        viewModel = viewModel,
+                        onOpenAlarms = { navController.navigate("alarms") },
+                        onOpenTools = { navController.navigate("clock-tools") },
+                        onMessage = { Toast.makeText(context, it, Toast.LENGTH_LONG).show() }
+                    )
                     MenuTile(
                         title = stringResource(R.string.manage_alarms_label),
                         icon = Icons.Default.Alarm,
                         onClick = { navController.navigate("alarms") })
+                    if (!viewModel.originalFirmware) MenuTile(
+                        title = stringResource(R.string.history_tile),
+                        icon = Icons.AutoMirrored.Filled.ShowChart,
+                        onClick = { navController.navigate("history") })
                     MenuTile(
                         title = stringResource(R.string.device_settings_button),
                         icon = Icons.Default.Settings,

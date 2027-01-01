@@ -24,7 +24,9 @@ data class SensorData(
     val rssi: Int,
     val name: String?,
     val macAddress: String,
-    val timestamp: Long = System.currentTimeMillis()
+    val timestamp: Long = System.currentTimeMillis(),
+    /** Both batteries together, in mV; 0 = not in this message, -1 = this clock never tells (original firmware). */
+    val batteryMv: Int = 0
 )
 
 class BluetoothScanner(
@@ -119,23 +121,16 @@ class BluetoothScanner(
             }
         }
 
-        val filters = listOf(
-            ScanFilter.Builder()
-                .apply {
-                    if (targetAddress != null) {
-                        // When targeting a specific device, filter by MAC only.
-                        // Adding setServiceData alongside setDeviceAddress causes
-                        // some Android BLE stacks to miss advertisements entirely.
-                        // SensorAdvertisementParser validates service data in software.
-                        setDeviceAddress(targetAddress)
-                    } else {
-                        // When scanning all devices, filter by service data UUID
-                        // to reduce results to Qingping sensors.
-                        setServiceData(UUID_SERVICE_ADVERTISING, null)
-                    }
-                }
-                .build()
-        )
+        val filters = if (targetAddress != null) {
+            // When targeting a specific device, filter by MAC only.
+            // Adding setServiceData alongside setDeviceAddress causes
+            // some Android BLE stacks to miss advertisements entirely.
+            listOf(ScanFilter.Builder().setDeviceAddress(targetAddress).build())
+        } else {
+            // PVVX custom (0x181A), BTHome (0xFCD2) and the original Qingping format.
+            listOf(UUID_SERVICE_ADVERTISING, SensorAdvertisementParser.UUID_PVVX, SensorAdvertisementParser.UUID_BTHOME)
+                .map { ScanFilter.Builder().setServiceData(it, null).build() }
+        }
 
         val settings = ScanSettings.Builder().setScanMode(scanMode).build()
 

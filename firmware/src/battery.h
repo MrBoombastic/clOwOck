@@ -1,0 +1,35 @@
+#ifndef _BATTERY_H_
+#define _BATTERY_H_
+
+#if USE_NI_ZN_BATTERY
+#define MAX_VBAT_MV		3550 // 3550 mV - > battery = 100% no load, 2950 at load (during measurement)
+#define MIN_VBAT_MV		2665 // 2665 mV - > battery = 0%
+
+#define END_VBAT2_MV	1300 // min level 1 battery
+
+#define LOW_VBAT_MV		2900 // level set LOW_CONNECT_LATENCY
+#define END_VBAT_MV		2600 // It is not recommended to write Flash below 2V, go to deep-sleep
+#else
+#define MAX_VBAT_MV		3000 // 3100 mV - > battery = 100% no load, 2950 at load (during measurement)
+#define MIN_VBAT_MV		2200 // 2200 mV - > battery = 0%
+
+#define LOW_VBAT_MV		2800 // level set LOW_CONNECT_LATENCY
+#if DEVICE_TYPE == DEVICE_CGD1
+#define END_VBAT_MV		2200
+#else
+#define END_VBAT_MV		2000 // It is not recommended to write Flash below 2V, go to deep-sleep
+#endif
+#endif
+u16 get_adc_mv(u32 p_ain);
+
+extern u32 adc_average;
+#if DEVICE_TYPE == DEVICE_CGD1
+extern u8 adc_hw_initialized;
+extern u8 adc_sample_error;
+#endif
+
+#define get_battery_mv() get_adc_mv(SHL_ADC_VBAT)	// Channel B0P/B5P
+
+u8 get_battery_level(u16 battery_mv);
+
+#endif // _BATTERY_H_

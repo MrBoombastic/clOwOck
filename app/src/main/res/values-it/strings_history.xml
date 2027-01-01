@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History -->
+    <string name="history_title">Cronologia</string>
+    <string name="history_keep">Conserva la cronologia</string>
+    <string name="history_connect_to_change">Connettiti per modificare</string>
+    <string name="history_needs_fw">Richiede la versione 6 del firmware</string>
+    <string name="history_reading">Lettura dall\'orologio…</string>
+    <string name="history_every_half_hour">Una lettura ogni mezz\'ora</string>
+    <string name="history_range_day">Giorno</string>
+    <string name="history_range_week">Settimana</string>
+    <string name="history_range_month">Mese</string>
+    <string name="history_range_year">Anno</string>
+    <string name="history_no_readings">Ancora nessuna lettura</string>
+    <string name="history_temperature">Temperatura</string>
+    <string name="history_humidity">Umidità</string>
+    <string name="history_stat_now">Ora</string>
+    <string name="history_stat_low">Min</string>
+    <string name="history_stat_high">Max</string>
+    <string name="history_stat_average">Media</string>
+    <plurals name="history_readings_count">
+        <item quantity="one">%d lettura</item>
+        <item quantity="many">%d letture</item>
+        <item quantity="other">%d letture</item>
+    </plurals>
+
+    <!-- Modified firmware guide -->
+    <string name="plus_guide_title">Firmware modificato</string>
+    <string name="plus_guide_bt_off_title">Disattivare il Bluetooth</string>
+    <string name="plus_guide_bt_off_body">Nell\'app: Home → Bluetooth dell\'orologio.\nSull\'orologio: tieni premuto il pulsante per 10 secondi fino a bt:OF, poi rilascia. Per riattivarlo: allo stesso modo, fino a bt:ON.\nDopo aver inserito batterie nuove il Bluetooth resta attivo per 5 minuti.</string>
+    <string name="plus_guide_all_alarms_title">Attivare o disattivare tutte le sveglie</string>
+    <string name="plus_guide_all_alarms_body">Tieni premuto il pulsante per 6 secondi fino a AL:ON o AL:OF, poi rilascia (prima di 10 secondi).</string>
+    <string name="plus_guide_alarm1_title">Impostare la sveglia 1 con il pulsante</string>
+    <string name="plus_guide_alarm1_body">Premi 3 volte, poi tieni premuto. Tenendo premuto l\'ora avanza a passi di 5 minuti.\nAttendi 4 secondi: posticipo sì o no (SN:ON / SN:OF), una pressione lo cambia.\nAttendi altri 4 secondi: salvata.</string>
+    <string name="plus_guide_set_time_title">Impostare data e ora con il pulsante</string>
+    <string name="plus_guide_set_time_body">Premi 5 volte, poi tieni premuto. Anno, mese, giorno, ora e minuti si susseguono.\nTenendo premuto cambia il numero; attendi 4 secondi per il successivo.</string>
+    <string name="plus_guide_end_alarm_title">Terminare del tutto una sveglia</string>
+    <string name="plus_guide_end_alarm_body">Mentre suona o è in posticipo: tieni premuto il pulsante per 2 secondi, oppure premi due volte. Una pressione breve la posticipa soltanto.\nUn segnale leggero può confermarlo, nell\'app: Home → Impostazioni dispositivo → Impostazioni sveglia → Segnale alla fine.</string>
+    <string name="plus_guide_soft_start_title">Avvio graduale</string>
+    <string name="plus_guide_soft_start_body">La sveglia inizia piano e sale fino al suo volume. Nell\'app: Home → Impostazioni dispositivo → Suono → Avvio graduale. Si può escludere per singole sveglie.</string>
+    <string name="plus_guide_skip_title">Saltare le sveglie</string>
+    <string name="plus_guide_skip_body">Tutte le sveglie di domani: l\'interruttore nella Home. Una sveglia ripetuta: aprila in Sveglie e scegli Salta la prossima. Poi tornano a suonare da sole.</string>
+    <string name="plus_guide_snooze_title">Durata e predefinito del posticipo</string>
+    <string name="plus_guide_snooze_body">Nell\'app: Home → Impostazioni dispositivo → Impostazioni sveglia.</string>
+    <string name="plus_guide_date_alarm_title">Sveglia in una data</string>
+    <string name="plus_guide_date_alarm_body">Nell\'app: apri una sveglia in Sveglie, lascia vuoti i giorni e scegli una data.</string>
+    <string name="plus_guide_timer_title">Timer</string>
+    <string name="plus_guide_timer_body">Nell\'app: Sveglie → Timer: un tempo dall\'elenco, oppure Altro per ore, minuti e secondi. L\'orologio suona allo scadere del tempo, anche con il telefono lontano.\nPer vederlo sull\'orologio: Home → Impostazioni dispositivo → Display.</string>
+    <string name="plus_guide_calibrate_title">Calibra l\'ora</string>
+    <string name="plus_guide_calibrate_body">Ogni connessione imposta l\'ora e insegna all\'orologio quanto sbaglia; poi si corregge da solo. Nell\'app: Home → Impostazioni dispositivo → Data e ora → Precisione dell\'orologio.</string>
+    <string name="plus_guide_summer_title">Ora legale e solare</string>
+    <string name="plus_guide_summer_body">L\'orologio cambia l\'ora automaticamente, anche senza un telefono vicino. Nell\'app: Home → Impostazioni dispositivo → Data e ora.</string>
+    <string name="plus_guide_hourly_beep_title">Segnale orario</string>
+    <string name="plus_guide_hourly_beep_body">Un breve segnale allo scoccare dell\'ora, nelle ore che scegli. Nell\'app: Home → Impostazioni dispositivo → Suono → Segnale orario.</string>
+    <string name="plus_guide_ringtone_title">La tua suoneria</string>
+    <string name="plus_guide_ringtone_body">Nell\'app: Home → Impostazioni dispositivo → Suono → Carica suoneria, poi scegli una suoneria o un brano dal telefono. Indichi l\'inizio e la fine della parte, fino a circa 6 minuti, secondo il formato audio.</string>
+    <string name="plus_guide_phone_ringtones_title">Suonerie sul telefono</string>
+    <string name="plus_guide_phone_ringtones_body">Una parte ritagliata si può salvare senza inviarla, anche lontano dall\'orologio: Salva nella finestra di ritaglio. Resta pronta da inviare, nel formato audio scelto, in Le mie suonerie.\nPer copiare la suoneria dell\'orologio: Home → Impostazioni dispositivo → Suono → Carica suoneria → Backup sul telefono.</string>
+    <string name="plus_guide_history_title">Cronologia</string>
+    <string name="plus_guide_history_body">L\'orologio registra temperatura e umidità ogni mezz\'ora, anche con il Bluetooth disattivato. Nell\'app: la pagina Cronologia; si può disattivare in alto.</string>
+    <string name="plus_guide_volume_title">Livelli di volume più netti</string>
+    <string name="plus_guide_volume_body">Ogni livello di volume è due volte più forte del precedente. Nell\'app: Home → Impostazioni dispositivo → Suono → volume.</string>
+    <string name="plus_guide_log_title">Registro</string>
+    <string name="plus_guide_log_body">L\'orologio ricorda cosa è successo. Viene aggiunto al registro dell\'app: Home → Impostazioni → Invia registro.</string>
+    <string name="plus_guide_pin_title">PIN</string>
+    <string name="plus_guide_pin_body">Solo i telefoni che conoscono il codice possono connettersi. Nell\'app: Home → Impostazioni dispositivo → Generale → PIN.</string>
+    <string name="plus_guide_reset_title">Ripristino di fabbrica</string>
+    <string name="plus_guide_reset_body">Tieni premuto il pulsante per 20 secondi. Cancella sveglie e impostazioni e rimuove un PIN dimenticato.</string>
+
+    <!-- Button guide -->
+    <string name="manual_title">Guida al pulsante</string>
+    <string name="manual_image_desc">L\'orologio visto di fronte, con il suo unico pulsante in alto</string>
+    <string name="manual_legend">I punti sono pressioni brevi, la barra è tenere premuto. La freccia mostra cosa appare sull\'orologio.</string>
+</resources>

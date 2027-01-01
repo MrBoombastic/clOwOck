@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Updates and backup (ClockToolsScreen) and the clock's event log. -->
+<resources>
+    <!-- General -->
+    <string name="tools_clock_busy">L\'orologio è occupato. Riprova tra poco.</string>
+    <string name="tools_action_failed_fmt">%1$s: %2$s</string>
+    <string name="tools_label_then_text">%1$s.\n\n%2$s</string>
+    <string name="tools_needs_connection">Richiede una connessione</string>
+    <string name="tools_start">Avvia</string>
+    <string name="tools_action_read_status">Lettura stato</string>
+
+    <!-- Firmware -->
+    <string name="tools_group_firmware">Firmware</string>
+    <string name="tools_clock_firmware">Firmware dell\'orologio</string>
+    <string name="tools_fw_original">Originale</string>
+    <string name="tools_fw_not_connected">Non connesso</string>
+    <string name="tools_fw_modified">Modificato</string>
+    <string name="tools_fw_modified_test">Modificato · versione di prova</string>
+    <string name="tools_fw_modified_version">Modificato · versione %1$s</string>
+    <string name="tools_fw_kind_modified">Un aggiornamento dell\'orologio</string>
+    <string name="tools_fw_kind_original">Il software originale Qingping</string>
+
+    <!-- Full backup -->
+    <string name="tools_backup">Backup del firmware</string>
+    <string name="tools_backup_confirm_text">Richiede alcuni minuti. L\'orologio continua a funzionare; tieni vicino il telefono.</string>
+    <string name="tools_backing_up">Backup in corso…</string>
+    <string name="tools_backup_ready">Backup completato. Scegli dove salvarlo.</string>
+    <string name="tools_backup_saved">Backup del firmware salvato</string>
+    <string name="tools_backup_not_saved">Il backup non è stato salvato</string>
+    <string name="tools_backup_failed">Il backup non è terminato; l\'orologio funziona come prima. Riprova più vicino all\'orologio.</string>
+
+    <!-- Install from a file -->
+    <string name="tools_install_file">Installa firmware da file</string>
+    <string name="tools_install_file_desc">Anche da un backup completo</string>
+    <string name="tools_backup_no_firmware">In questo backup non è stato trovato un firmware completo dell\'orologio</string>
+    <string name="tools_not_firmware">Questo file non è un firmware per questo orologio</string>
+    <string name="tools_fw_from_backup">, da un backup completo. Viene ripristinato solo il firmware; sveglie e impostazioni restano come sono ora</string>
+    <string name="tools_fw_other_version">. Non è la versione inclusa in questa app. Una versione precedente può perdere PIN, suoneria e impostazioni</string>
+    <string name="tools_file_is_original">Questo file contiene il firmware originale, e l\'orologio lo ha già</string>
+
+    <!-- Install / update the modified firmware -->
+    <string name="tools_update_to">Aggiorna alla versione %1$s</string>
+    <string name="tools_install_plus">Installa il firmware modificato</string>
+    <string name="tools_installed_test">Installato: una versione di prova</string>
+    <string name="tools_installed_version">Installato: versione %1$s</string>
+    <string name="tools_up_to_date">Aggiornato</string>
+    <string name="tools_version">Versione %1$s</string>
+    <string name="tools_plus_firmware_version">Firmware modificato, versione %1$s</string>
+    <string name="tools_update_confirm_title">Installare questo aggiornamento?</string>
+    <string name="tools_update_confirm_text">Tieni il telefono vicino all\'orologio e lo schermo acceso. Al termine l\'orologio si riavvia.</string>
+    <string name="tools_install">Installa</string>
+    <string name="tools_updated_connected">Orologio aggiornato e connesso</string>
+    <string name="tools_update_sent">Aggiornamento inviato. Riconnettiti quando l\'orologio mostra l\'ora.</string>
+    <string name="tools_update_stopped">Il trasferimento si è interrotto. L\'orologio mantiene il firmware attuale. Riprova tra poco.</string>
+    <string name="tools_update_failed">Aggiornamento fallito: %1$s</string>
+
+    <!-- Install over the original firmware -->
+    <string name="tools_activate_title">Installare il firmware modificato?</string>
+    <string name="tools_activate_text">1. Chiudi l\'app Qingping.\n2. Tieni premuto il pulsante superiore dell\'orologio per 2-3 secondi.\n3. Tocca subito Avvia.\n\nIl software originale resta salvato sull\'orologio. Tieni vicino il telefono e lo schermo acceso.</string>
+    <string name="tools_activate_connected">Installato e connesso</string>
+    <string name="tools_activate_sent">Inviato. Riconnettiti quando l\'orologio mostra l\'ora.</string>
+    <string name="tools_pairing_refused">L\'orologio non ha accettato la connessione. Tieni premuto il suo pulsante per 2-3 secondi finché l\'icona Bluetooth lampeggia, poi tocca subito Avvia.</string>
+    <string name="tools_already_modified">L\'orologio ha già il firmware modificato. Connettiti prima, poi aggiorna.</string>
+    <string name="tools_activate_stopped">Il trasferimento si è interrotto. L\'orologio mantiene il firmware originale. Tieni di nuovo premuto il pulsante per 2-3 secondi, poi tocca Avvia.</string>
+    <string name="tools_failed">Non riuscito: %1$s</string>
+
+    <!-- Back to the original firmware -->
+    <string name="tools_return_original">Torna al firmware originale</string>
+    <string name="tools_already_original">Già originale</string>
+    <string name="tools_return">Torna</string>
+    <string name="tools_original_ring_text">Il firmware originale non supporta la tua suoneria. Cambiarla ora con una supportata?</string>
+    <string name="tools_dont_change">Non cambiare</string>
+    <string name="tools_change">Cambia</string>
+    <string name="tools_downloading_original">Download del firmware originale…</string>
+    <string name="tools_original_download_failed">Impossibile scaricare il firmware originale da Qingping. Controlla la connessione internet e riprova. Nulla è stato modificato sull\'orologio.</string>
+    <string name="tools_original_done">Fatto. L\'orologio usa il software originale. Per connetterti: tieni premuto il pulsante dell\'orologio per 2 secondi finché l\'icona Bluetooth lampeggia, poi tocca Connetti.</string>
+    <string name="tools_original_not_found">Inviato, ma l\'orologio non è ancora stato trovato. Se sul display non compare l\'ora, togli entrambe le batterie per 10 secondi e rimettile.</string>
+    <string name="tools_ring_not_replaced">Impossibile sostituire la suoneria. L\'orologio mantiene il firmware modificato. Avvicina il telefono e riprova.</string>
+    <string name="tools_original_failed">Installazione non riuscita. L\'orologio mantiene il firmware modificato.</string>
+
+    <!-- Settings and alarms -->
+    <string name="tools_group_settings">Impostazioni e sveglie</string>
+    <string name="tools_save_file">Salva su file</string>
+    <string name="tools_restore_file">Ripristina da file</string>
+    <string name="tools_action_save_settings">Salvataggio copia impostazioni</string>
+    <string name="tools_action_restore_settings">Ripristino impostazioni</string>
+    <string name="tools_settings_saved">Impostazioni salvate</string>
+    <string name="tools_not_settings_file">Questo non è un file di impostazioni salvato da questa app. Nulla è stato modificato.</string>
+    <string name="tools_restored">Impostazioni e sveglie ripristinate</string>
+    <string name="tools_restored_alarms_off">Impostazioni e sveglie ripristinate. Nota: in questo file tutte le sveglie sono disattivate, quindi nessuna suonerà.</string>
+
+    <!-- The clock's event log -->
+    <string name="log_started">Orologio avviato</string>
+    <string name="log_started_bt_5min">Bluetooth disattivato dopo 5 min</string>
+    <string name="log_settings_empty">memoria impostazioni vuota</string>
+    <string name="log_settings_other">impostazioni di un\'altra versione</string>
+    <string name="log_settings_repaired">impostazioni riparate</string>
+    <string name="log_settings_renewed">memoria impostazioni rinnovata una volta</string>
+    <string name="log_alarm_skipped">Sveglia %1$d saltata</string>
+    <string name="log_alarm_rang">La sveglia %1$d ha suonato</string>
+    <string name="log_alarm_rang_again">La sveglia %1$d ha suonato di nuovo, dopo il posticipo</string>
+    <string name="log_alarm_stopped_button">Sveglia fermata con il pulsante</string>
+    <string name="log_alarm_stopped_itself">Sveglia fermata da sola</string>
+    <plurals name="log_button_touched">
+        <item quantity="one">Il pulsante è stato toccato %d volta durante la suoneria</item>
+        <item quantity="many">Il pulsante è stato toccato %d volte durante la suoneria</item>
+        <item quantity="other">Il pulsante è stato toccato %d volte durante la suoneria</item>
+    </plurals>
+    <string name="log_all_alarms_on">Tutte le sveglie attivate</string>
+    <string name="log_all_alarms_off">Tutte le sveglie disattivate</string>
+    <string name="log_bluetooth_on">Bluetooth attivato</string>
+    <string name="log_bluetooth_off">Bluetooth disattivato</string>
+    <string name="log_reason_button">pulsante</string>
+    <string name="log_reason_5min">5 min dopo l\'avvio</string>
+    <string name="log_reason_app">app</string>
+    <string name="log_alarm1_set_button">Sveglia 1 impostata alle %1$s con il pulsante</string>
+    <string name="log_time_set_button">Ora impostata con il pulsante: %1$s</string>
+    <string name="log_time_from_phone">Ora impostata dal telefono (l\'orologio era sfasato di %1$d s)</string>
+    <string name="log_self_corrected">L\'orologio si è corretto di %1$s s</string>
+    <string name="log_factory_reset">Ripristino di fabbrica</string>
+    <plurals name="log_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="log_snooze_settings_on">Impostazioni posticipo: nuove sveglie sì, %1$s</string>
+    <string name="log_snooze_settings_off">Impostazioni posticipo: nuove sveglie no, %1$s</string>
+    <string name="log_alarm1_snooze_on">Posticipo sveglia 1 attivato con il pulsante</string>
+    <string name="log_alarm1_snooze_off">Posticipo sveglia 1 disattivato con il pulsante</string>
+    <string name="log_alarm_off_app">Sveglia %1$d disattivata dall\'app</string>
+    <string name="log_alarm_set_app">Sveglia impostata dall\'app alle %1$s</string>
+    <string name="log_setting_changed">Impostazione modificata dall\'app</string>
+    <string name="log_history_on">Cronologia attivata</string>
+    <string name="log_history_off">Cronologia disattivata</string>
+    <string name="log_ring_found_again">Suoneria ritrovata dopo un riavvio</string>
+    <string name="log_ring_taken_over">Suoneria recuperata dal firmware originale</string>
+    <string name="log_ring_repaired_after_original">Suoneria riparata dopo il firmware originale</string>
+    <string name="log_rang_on_request">Ha suonato su richiesta (Home Assistant)</string>
+    <string name="log_summer_time">Passaggio all\'ora legale</string>
+    <string name="log_winter_time">Passaggio all\'ora solare</string>
+    <string name="log_ring_late">L\'audio della suoneria è arrivato in ritardo (%1$s s · %2$s)</string>
+    <string name="log_ended_two_clicks">Sveglia terminata con due clic</string>
+    <string name="log_end_beeped">Segnale: la sveglia è terminata</string>
+    <string name="log_ended_hold">Sveglia terminata tenendo premuto il pulsante</string>
+    <string name="log_pin_off">PIN disattivato</string>
+    <string name="log_pin_set">PIN impostato</string>
+    <string name="log_pin_wrong">Inserito un PIN errato</string>
+    <string name="log_digit_darkness">Intensità delle cifre modificata (%1$s)</string>
+    <string name="log_darkness_normal">normale</string>
+    <string name="log_darkness_darker">più scura</string>
+    <string name="log_darkness_darkest">molto scura</string>
+    <string name="log_beeped_instead">Segnale acustico al posto della suoneria (%1$s)</string>
+    <string name="log_beep_no_memory">memoria non trovata</string>
+    <string name="log_beep_no_ringtone">nessuna suoneria salvata</string>
+    <string name="log_beep_memory_busy">memoria occupata</string>
+    <string name="log_beep_unreadable">suoneria non leggibile</string>
+    <string name="log_beep_damaged">suoneria danneggiata</string>
+    <string name="log_update_started">Aggiornamento firmware avviato</string>
+    <string name="log_update_not_finished">Aggiornamento firmware non completato</string>
+    <string name="log_event">Evento %1$d (%2$d, %3$d)</string>
+</resources>

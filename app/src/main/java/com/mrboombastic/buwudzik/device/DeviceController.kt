@@ -33,7 +33,7 @@ interface DeviceController {
     fun close()
     
     // For audio upload (from BleDeviceController)
-    suspend fun uploadAudio(audioData: ByteArray, signature: ByteArray, onProgress: (Float) -> Unit): Boolean
+    suspend fun uploadAudio(audioData: ByteArray, signature: ByteArray, sampleRate: Int = 8000, onProgress: (Float) -> Unit): Boolean
     suspend fun previewRingtone(settings: DeviceSettings? = null): Boolean
     suspend fun previewBrightness(brightness: Int): Boolean
     suspend fun synchronizeTime(timestamp: Long? = null): Boolean

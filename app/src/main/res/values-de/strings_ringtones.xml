@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ringtone page -->
+    <string name="ringtones_title">Klingelton</string>
+    <string name="ringtones_on_clock">Auf dem Wecker</string>
+    <string name="ringtones_back_up">Auf dem Telefon sichern</string>
+    <string name="ringtones_back_up_desc">Eine Kopie des Wecker-Klingeltons in Ihrem Ordner behalten</string>
+    <string name="ringtones_ready_made_on_clock">Der Wecker hat einen fertigen Klingelton</string>
+    <string name="ringtones_choose_song">Song auswählen</string>
+    <string name="ringtones_from_phone">Vom Telefon</string>
+    <string name="ringtones_mine">Meine Klingeltöne</string>
+    <string name="ringtones_mine_empty">Gespeicherte Klingeltöne erscheinen hier</string>
+    <string name="ringtones_folder">Ordner</string>
+    <string name="ringtones_folder_not_chosen">Nicht gewählt</string>
+    <string name="ringtones_folder_not_found">Nicht gefunden. Erneut wählen</string>
+    <string name="ringtones_ready_made">Fertige</string>
+    <string name="ringtones_current">Jetzt auf dem Wecker</string>
+    <string name="ringtones_play">Abspielen</string>
+    <string name="ringtones_stop">Stopp</string>
+    <string name="ringtones_send_ask">An den Wecker senden?</string>
+    <string name="ringtones_send">Senden</string>
+    <string name="ringtones_send_to_clock">An den Wecker senden</string>
+    <string name="ringtones_rename">Umbenennen</string>
+    <string name="ringtones_share">Teilen</string>
+    <string name="ringtones_delete">Löschen</string>
+    <string name="ringtones_delete_ask">Vom Telefon löschen?</string>
+    <string name="ringtones_saved">Gespeichert</string>
+    <string name="ringtones_not_saved">Wurde nicht gespeichert</string>
+    <string name="ringtones_damaged">Diese Datei ist beschädigt</string>
+    <string name="ringtones_failed">Hat nicht geklappt</string>
+    <string name="ringtones_no_format">Dieser Wecker kann dieses Format nicht abspielen</string>
+    <string name="ringtones_too_long_for_clock">Zu lang für diesen Wecker</string>
+    <string name="ringtones_copying">Klingelton wird kopiert…</string>
+    <string name="ringtones_saving">Wird gespeichert…</string>
+    <string name="ringtones_no_own">Der Wecker hat keinen eigenen Klingelton</string>
+    <string name="ringtones_not_copied">Wurde nicht gespeichert. Versuchen Sie es näher am Wecker erneut</string>
+    <string name="ringtones_unnamed">Klingelton</string>
+    <string name="ringtones_length_format">%1$s · %2$s</string>
+
+    <!-- Choosing a part of a song -->
+    <string name="ringtones_trim_title">Ausschnitt wählen</string>
+    <string name="ringtones_trim_start_here">Hier beginnen</string>
+    <string name="ringtones_trim_end_here">Hier enden</string>
+    <string name="ringtones_trim_start">Anfang</string>
+    <string name="ringtones_trim_end">Ende</string>
+    <string name="ringtones_trim_of_max">von %1$s</string>
+    <string name="ringtones_trim_used">%1$d%% belegt</string>
+    <string name="ringtones_trim_too_long">Zu lang. Höchstens %1$s</string>
+    <string name="ringtones_trim_sending_time">Senden an den Wecker: etwa %1$s</string>
+    <string name="ringtones_trim_example">Zum Beispiel %1$s</string>
+    <string name="ringtones_format">Tonformat</string>
+    <string name="ringtones_format_automatic">Automatisch</string>
+    <string name="ringtones_format_automatic_value">Automatisch · %1$s</string>
+    <string name="ringtones_format_best">Das beste, das passt</string>
+    <string name="ringtones_format_up_to">Bis zu %1$s</string>
+    <string name="ringtones_channel_mono">Mono (links + rechts)</string>
+    <string name="ringtones_channel_left">Links</string>
+    <string name="ringtones_channel_right">Rechts</string>
+    <plurals name="ringtones_about_seconds">
+        <item quantity="one">%d Sek.</item>
+        <item quantity="other">%d Sek.</item>
+    </plurals>
+    <plurals name="ringtones_about_minutes">
+        <item quantity="one">%d Min.</item>
+        <item quantity="other">%d Min.</item>
+    </plurals>
+</resources>

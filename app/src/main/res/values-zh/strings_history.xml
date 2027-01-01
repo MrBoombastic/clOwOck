@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History -->
+    <string name="history_title">历史记录</string>
+    <string name="history_keep">保留历史记录</string>
+    <string name="history_connect_to_change">连接后才能更改</string>
+    <string name="history_needs_fw">需要固件版本 6</string>
+    <string name="history_reading">正在从时钟读取…</string>
+    <string name="history_every_half_hour">每半小时记录一次</string>
+    <string name="history_range_day">天</string>
+    <string name="history_range_week">周</string>
+    <string name="history_range_month">月</string>
+    <string name="history_range_year">年</string>
+    <string name="history_no_readings">暂无读数</string>
+    <string name="history_temperature">温度</string>
+    <string name="history_humidity">湿度</string>
+    <string name="history_stat_now">当前</string>
+    <string name="history_stat_low">最低</string>
+    <string name="history_stat_high">最高</string>
+    <string name="history_stat_average">平均</string>
+    <plurals name="history_readings_count">
+        <item quantity="other">%d 条读数</item>
+    </plurals>
+
+    <!-- Modified firmware guide -->
+    <string name="plus_guide_title">改版固件</string>
+    <string name="plus_guide_bt_off_title">关闭蓝牙</string>
+    <string name="plus_guide_bt_off_body">在应用中：主页 → 时钟蓝牙。\n在时钟上：按住按钮 10 秒直到显示 bt:OF，然后松开。重新开启：同样操作，直到显示 bt:ON。\n装入新电池后，蓝牙会保持开启 5 分钟。</string>
+    <string name="plus_guide_all_alarms_title">开启或关闭所有闹钟</string>
+    <string name="plus_guide_all_alarms_body">按住按钮 6 秒直到显示 AL:ON 或 AL:OF，然后松开（在 10 秒之前）。</string>
+    <string name="plus_guide_alarm1_title">用按钮设置闹钟 1</string>
+    <string name="plus_guide_alarm1_body">按 3 次，然后按住。按住时时间以 5 分钟为步长变化。\n等 4 秒：贪睡开或关（SN:ON / SN:OF），按一下切换。\n再等 4 秒：已保存。</string>
+    <string name="plus_guide_set_time_title">用按钮设置日期和时间</string>
+    <string name="plus_guide_set_time_body">按 5 次，然后按住。依次设置年、月、日、时、分。\n按住可改变数字；等 4 秒进入下一项。</string>
+    <string name="plus_guide_end_alarm_title">彻底结束闹钟</string>
+    <string name="plus_guide_end_alarm_body">响铃或贪睡等待时：按住按钮 2 秒，或按两下。短按一下只会贪睡。\n可用轻微的提示音确认，在应用中开启：主页 → 设备设置 → 闹钟设置 → 结束时发出提示音。</string>
+    <string name="plus_guide_soft_start_title">渐强响铃</string>
+    <string name="plus_guide_soft_start_body">闹钟从小声开始，逐渐增大到设定音量。在应用中：主页 → 设备设置 → 声音 → 渐强响铃。可单独为某个闹钟关闭。</string>
+    <string name="plus_guide_skip_title">跳过闹钟</string>
+    <string name="plus_guide_skip_body">明天的所有闹钟：使用主页上的开关。单个重复闹钟：在“闹钟”中打开它，选择“跳过下一次”。之后它们会自动恢复响铃。</string>
+    <string name="plus_guide_snooze_title">贪睡时长和默认值</string>
+    <string name="plus_guide_snooze_body">在应用中：主页 → 设备设置 → 闹钟设置。</string>
+    <string name="plus_guide_date_alarm_title">指定日期的闹钟</string>
+    <string name="plus_guide_date_alarm_body">在应用中：在“闹钟”中打开一个闹钟，星期留空，然后选择日期。</string>
+    <string name="plus_guide_timer_title">计时器</string>
+    <string name="plus_guide_timer_body">在应用中：闹钟 → 计时器：从列表中选择时长，或选“其他”设置小时、分钟和秒。时间到时时钟会响铃，手机不在身边也一样。\n要在时钟上显示：主页 → 设备设置 → 显示。</string>
+    <string name="plus_guide_calibrate_title">校准时间</string>
+    <string name="plus_guide_calibrate_body">每次连接都会设置时间，并让时钟学习自身的偏差，之后它会自动校正。在应用中：主页 → 设备设置 → 日期和时间 → 走时精度。</string>
+    <string name="plus_guide_summer_title">夏令时和冬令时</string>
+    <string name="plus_guide_summer_body">时钟会自动调整小时，附近没有手机也一样。在应用中：主页 → 设备设置 → 日期和时间。</string>
+    <string name="plus_guide_hourly_beep_title">整点提示音</string>
+    <string name="plus_guide_hourly_beep_body">在您选择的时段内，每到整点发出短提示音。在应用中：主页 → 设备设置 → 声音 → 整点提示音。</string>
+    <string name="plus_guide_ringtone_title">您自己的铃声</string>
+    <string name="plus_guide_ringtone_body">在应用中：主页 → 设备设置 → 声音 → 上传铃声，然后从手机中选择铃声或歌曲。标记片段的开始和结束，最长约 6 分钟，具体取决于声音格式。</string>
+    <string name="plus_guide_phone_ringtones_title">手机上的铃声</string>
+    <string name="plus_guide_phone_ringtones_body">剪好的片段可以只保存不发送，即使不在时钟附近也行：在剪辑窗口中点“保存”。它会按所选声音格式保存在“我的铃声”中，随时可发送。\n复制时钟自身的铃声：主页 → 设备设置 → 声音 → 上传铃声 → 备份到手机。</string>
+    <string name="plus_guide_history_title">历史记录</string>
+    <string name="plus_guide_history_body">时钟每半小时记录一次温度和湿度，蓝牙关闭时也一样。在应用中：“历史记录”页面；可在页面顶部将其关闭。</string>
+    <string name="plus_guide_volume_title">更分明的音量级别</string>
+    <string name="plus_guide_volume_body">每一级音量都是前一级的两倍响。在应用中：主页 → 设备设置 → 声音 → 音量。</string>
+    <string name="plus_guide_log_title">日志</string>
+    <string name="plus_guide_log_body">时钟会记录发生过的事件，并写入应用日志：主页 → 设置 → 发送日志。</string>
+    <string name="plus_guide_pin_title">PIN</string>
+    <string name="plus_guide_pin_body">只有知道密码的手机才能连接。在应用中：主页 → 设备设置 → 常规 → PIN。</string>
+    <string name="plus_guide_reset_title">恢复出厂设置</string>
+    <string name="plus_guide_reset_body">按住按钮 20 秒。会清除闹钟和设置，并移除忘记的 PIN。</string>
+
+    <!-- Button guide -->
+    <string name="manual_title">按钮指南</string>
+    <string name="manual_image_desc">时钟正面，唯一的按钮在顶部</string>
+    <string name="manual_legend">圆点表示短按，横条表示长按。箭头后是时钟上显示的内容。</string>
+</resources>

@@ -133,3 +133,5 @@ scratch
 .claude
 .codex
 mapping.txt
+# Local test files (e.g. original clock firmware) that must not be committed
+app/src/test/local/

@@ -54,7 +54,10 @@ class TokenStorage(context: Context) {
     fun generateToken(): ByteArray {
         val token = ByteArray(TOKEN_SIZE)
         secureRandom.nextBytes(token)
-        AppLogger.d(TAG, "Generated new token: ${bytesToHex(token)}")
+        AppLogger.d(
+            TAG,
+            "Generated new token"
+        ) // never the token itself: the log is kept and shared in reports
         return token
     }
 
@@ -89,7 +92,7 @@ class TokenStorage(context: Context) {
     internal fun tokenPreferenceKey(macAddress: String): String = macAddressToKey(macAddress)
 
     private fun macAddressToKey(macAddress: String): String {
-        // Convert the MAC address to a safe key: "58:2D:34:50:A0:81" -> "token_58_2d_34_50_a0_81"
+        // Convert the MAC address to a safe key: "AA:BB:CC:DD:EE:FF" -> "token_aa_bb_cc_dd_ee_ff"
         return "token_${macAddress.lowercase().replace(":", "_")}"
     }
 

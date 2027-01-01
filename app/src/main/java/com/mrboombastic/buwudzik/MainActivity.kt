@@ -57,7 +57,12 @@ import com.mrboombastic.buwudzik.data.SettingsRepository
 import com.mrboombastic.buwudzik.device.BluetoothScanner
 import com.mrboombastic.buwudzik.ui.components.CustomSnackbarHost
 import com.mrboombastic.buwudzik.ui.components.ReleaseChangelogMarkdown
+import com.mrboombastic.buwudzik.ui.components.ClockJobOverlays
 import com.mrboombastic.buwudzik.ui.screens.AlarmManagementScreen
+import com.mrboombastic.buwudzik.ui.screens.ClockManualScreen
+import com.mrboombastic.buwudzik.ui.screens.ClockToolsScreen
+import com.mrboombastic.buwudzik.ui.screens.HistoryScreen
+import com.mrboombastic.buwudzik.ui.screens.PlusGuideScreen
 import com.mrboombastic.buwudzik.ui.screens.DebugSavedDataScreen
 import com.mrboombastic.buwudzik.ui.screens.DeviceImportScreen
 import com.mrboombastic.buwudzik.ui.screens.DeviceListScreen
@@ -65,6 +70,7 @@ import com.mrboombastic.buwudzik.ui.screens.DeviceSettingsScreen
 import com.mrboombastic.buwudzik.ui.screens.DeviceSetupScreen
 import com.mrboombastic.buwudzik.ui.screens.DeviceSharingScreen
 import com.mrboombastic.buwudzik.ui.screens.HomeScreen
+import com.mrboombastic.buwudzik.ui.screens.LicencesScreen
 import com.mrboombastic.buwudzik.ui.screens.RingtoneUploadScreen
 import com.mrboombastic.buwudzik.ui.screens.SettingsScreen
 import com.mrboombastic.buwudzik.ui.theme.ClOwOckTheme
@@ -85,9 +91,11 @@ class MainActivity : AppCompatActivity() {
     private lateinit var scanner: BluetoothScanner
     private lateinit var settingsRepository: SettingsRepository
     private var mainViewModel: MainViewModel? = null
+    private var clockCheck: kotlinx.coroutines.Job? = null
 
     override fun onPause() {
         super.onPause()
+        clockCheck?.cancel(); clockCheck = null
         // Stop BLE scanning and the active connection when the app goes to the background.
         // The connection is only suspended: system pickers (audio file chooser, permission
         // dialogs) pause the activity too, so it has to come back when the user returns.
@@ -99,15 +107,24 @@ class MainActivity : AppCompatActivity() {
         super.onResume()
         // Resume BLE scan only when a device is configured and permissions are granted
         val vm = mainViewModel ?: return
+        vm.cancelBackgroundDisconnect()
+        // Picks up changes made with the clock's own button (all alarms off, alarm 1) while the app is open.
+        clockCheck?.cancel()
+        clockCheck = lifecycleScope.launch {
+            while (true) {
+                vm.checkClockButton(); kotlinx.coroutines.delay(5_000)
+            }
+        }
         vm.refreshBluetoothState()
         vm.checkPairingStatus()
         if (BluetoothUtils.hasBluetoothPermissions(this) &&
             vm.activeMac.isNotEmpty() &&
+            !vm.disconnectedByUser &&
             !vm.deviceConnected.value &&
             !vm.deviceConnecting.value
         ) {
             if (!vm.resumeConnectionIfNeeded()) {
-                vm.startScanning()
+                vm.autoConnect()
             }
         }
     }
@@ -191,6 +208,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        AppLogger.init(applicationContext)
         super.onCreate(savedInstanceState)
 
         val deviceProfileRepository = DeviceProfileRepository(applicationContext)
@@ -241,6 +259,12 @@ class MainActivity : AppCompatActivity() {
                 ) {
                     val navController = rememberNavController()
                     LocalContext.current
+                    // While firmware is sent or read the screen stays on, so the app is not sent to the background mid-transfer.
+                    val updatingNow by viewModel.updating.collectAsState()
+                    LaunchedEffect(updatingNow) {
+                        if (updatingNow) window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                        else window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                    }
                     val resources = LocalResources.current
                     // Decided once: changing it later would rebuild the graph and reset navigation.
                     val startDestination = remember {
@@ -321,14 +345,12 @@ class MainActivity : AppCompatActivity() {
 
                     LaunchedEffect(disconnectionEvent) {
                         disconnectionEvent?.let { reason ->
-                            // Reset connection state FIRST
+                            // Reset connection state FIRST. The page stays as it is: jumping to Home tore down
+                            // update and backup pages, and the clock restarts on purpose during those.
                             viewModel.handleUnexpectedDisconnect()
-
-                            // Navigate to home without popping home itself (inclusive=true empties the graph and
-                            // can leave a blank NavHost until the new home entry is committed).
-                            navController.navigate("home") {
-                                launchSingleTop = true
-                                popUpTo("home") { inclusive = false }
+                            if (viewModel.updating.value) {
+                                viewModel.clearDisconnectionEvent()
+                                return@let
                             }
 
                             val reasonMessage = reason.getMessage(resources)
@@ -358,7 +380,7 @@ class MainActivity : AppCompatActivity() {
                             // Avoid showing a generic "Disconnected" message if we already have a specific DisconnectionEvent
                             val isGenericDisconnect =
                                 error.trim() == "Disconnected" || error.startsWith("Disconnected (status")
-                            if (!isGenericDisconnect) {
+                            if (!isGenericDisconnect && !viewModel.updating.value) {
                                 snackbarHostState.showSnackbar(
                                     message = error,
                                     duration = SnackbarDuration.Long,
@@ -427,6 +449,8 @@ class MainActivity : AppCompatActivity() {
                         )
                     }
 
+                    ClockJobOverlays(viewModel)
+
                     @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter") Scaffold(
                         snackbarHost = { CustomSnackbarHost(snackbarHostState) }) { _ ->
                         NavHost(
@@ -459,6 +483,13 @@ class MainActivity : AppCompatActivity() {
                             composable("device-settings") {
                                 DeviceSettingsScreen(navController, viewModel)
                             }
+                            composable("device-settings/{section}") { entry ->
+                                DeviceSettingsScreen(
+                                    navController,
+                                    viewModel,
+                                    entry.arguments?.getString("section")
+                                )
+                            }
                             composable("ringtone-upload") {
                                 RingtoneUploadScreen(navController, viewModel)
                             }
@@ -483,6 +514,11 @@ class MainActivity : AppCompatActivity() {
                                     viewModel = viewModel
                                 )
                             }
+                            composable("licences") { LicencesScreen(navController) }
+                            composable("clock-tools") { ClockToolsScreen(navController, viewModel) }
+                            composable("history") { HistoryScreen(navController, viewModel) }
+                            composable("plus-guide") { PlusGuideScreen(navController) }
+                            composable("clock-manual") { ClockManualScreen(navController) }
                             composable("devices") {
                                 DeviceListScreen(navController, viewModel)
                             }

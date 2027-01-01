@@ -18,8 +18,8 @@ configure<com.android.build.api.variant.ApplicationAndroidComponentsExtension> {
 
 var minSDK = 29
 var targetSDK = 37
-var version = 55
-var name = "1.13.2"
+var version = 56
+var name = "2.0.0-beta.1"
 
 configure<ApplicationExtension> {
     val canaryBuild = providers.gradleProperty("CANARY_BUILD").orNull

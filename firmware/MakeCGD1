@@ -1,0 +1,32 @@
+# Usage: make -f MakeCGD1 TC32_PATH=/absolute/path/to/tc32/bin/
+.DEFAULT_GOAL := cgd1
+.NOTPARALLEL:
+PROJECT_NAME := CGD1
+# v1.34: without G722 (2.4 KB): the app only sends ADPCM; a stored G722 ringtone beeps instead.
+CGD1_DECODERS ?= PCM8 PCM16 ADPCM ALAW ULAW G722 SBC MSBC TSBC
+ifeq ($(strip $(CGD1_DECODERS)),)
+$(error Enable at least one audio decoder in CGD1_DECODERS)
+endif
+ifneq ($(filter-out PCM PCM8 PCM16 ADPCM G711 ALAW ULAW G722 SBC MSBC TSBC,$(CGD1_DECODERS)),)
+$(error Unknown CGD1_DECODERS entry)
+endif
+POJECT_DEF := -DDEVICE_TYPE=58 -DCGD1_TELINK -DDECODER_CUSTOM $(addprefix -DDECODER_,$(CGD1_DECODERS))
+include makefile
+
+
+.PHONY: cgd1 cgd1-options
+cgd1: pre-build main-build
+$(OBJS): $(OUT_PATH)/cgd1.options $(wildcard src/decoders/*.h) src/cgd1/cgd1_audio.h src/cgd1/cgd1_internal.h src/cgd1/cgd1_app.h $(wildcard src/*.h src/cgd1/*.h)
+$(OUT_PATH)/cgd1.options: cgd1-options
+	@mkdir -p $(OUT_PATH)
+	@printf '%s\n' '$(GCC_FLAGS)' > $@.tmp
+	@cmp -s $@.tmp $@ || mv $@.tmp $@
+	@rm -f $@.tmp
+
+# v1.33: these files are compiled for size (about 0.8 KB less). Only screen, menu and alarm code:
+# update, Bluetooth, flash, sound and chip timing stay at -O2.
+# v1.34: also three sound formats (G.722 is even a little faster that way, the other two are light).
+# v1.36: also the button and screen-drawing files (compared with the -O2 build in simulation: the same).
+# -fno-jump-tables is a must: this compiler's -Os writes byte tables and reads them as words (crash).
+CGD1_SMALL := cgd1_key cgd1_app cgd1_alarm cgd1_extra lcd_cgd1 decoders/libg722 decoders/libpcm decoders/libg711
+$(foreach f,$(CGD1_SMALL),$(OUT_PATH)/src/$(f).o ./$(OUT_PATH)/src/$(f).o): GCC_FLAGS += -Os -fno-jump-tables

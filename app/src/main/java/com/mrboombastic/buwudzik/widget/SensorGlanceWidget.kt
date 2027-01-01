@@ -91,7 +91,8 @@ class SensorGlanceWidget : GlanceAppWidget() {
                 val showWidgetError = settingsRepo.showWidgetError
                 val locale = widgetLocale(context, settingsRepo)
 
-                val tempText = temp?.let { "%.1f°C".format(locale, it) } ?: "—"
+                val tempF = settingsRepo.tempF
+                val tempText = temp?.let { String.format(locale, "%.1f%s", com.mrboombastic.buwudzik.data.TempUnits.show(it, tempF), com.mrboombastic.buwudzik.data.TempUnits.symbol(tempF)) } ?: "-"
                 val humidityText = humidity?.let { "💧%.0f%%".format(locale, it) } ?: ""
                 val batteryText = if (battery > 0) "🔋$battery%" else ""
                 val lastUpdateText = if (lastUpdate > 0) {
@@ -346,7 +347,7 @@ class SensorGlanceWidget : GlanceAppWidget() {
                             )
 
                             else -> Text(
-                                text = "—", style = TextStyle(
+                                text = "-", style = TextStyle(
                                     color = dimText, fontSize = footerSizeVal.sp
                                 )
                             )

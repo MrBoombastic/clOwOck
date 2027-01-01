@@ -44,6 +44,8 @@ import kotlin.time.Duration.Companion.milliseconds
  * @param minTotalSeconds Lowest allowed value in seconds
  * @param maxMinutes Upper bound of the minutes slider
  * @param debounceMs Delay after the last button tap before [onValueChangeFinished] is called
+ * @param maxTotalSeconds Highest allowed value in seconds (defaults to [maxMinutes] and 59 seconds)
+ * @param secondStep Step of the seconds slider and buttons (e.g. 15 for a device that keeps 15 s steps)
  */
 @Composable
 fun DurationPicker(
@@ -55,11 +57,12 @@ fun DurationPicker(
     enabled: Boolean = true,
     minTotalSeconds: Int = 1,
     maxMinutes: Int = 99,
-    debounceMs: Long = 500
+    debounceMs: Long = 500,
+    maxTotalSeconds: Int = maxMinutes * 60 + 59,
+    secondStep: Int = 1
 ) {
     val coroutineScope = rememberCoroutineScope()
     var finishJob by remember { mutableStateOf<Job?>(null) }
-    val maxTotalSeconds = maxMinutes * 60 + 59
     val minutes = totalSeconds / 60
     val seconds = totalSeconds % 60
 
@@ -94,14 +97,14 @@ fun DurationPicker(
         )
         DurationUnitRow(
             unitLabel = stringResource(R.string.duration_seconds),
-            value = seconds,
-            maxValue = 59,
+            value = seconds / secondStep,
+            maxValue = 59 / secondStep,
             enabled = enabled,
-            canDecrease = totalSeconds > minTotalSeconds,
-            canIncrease = totalSeconds < maxTotalSeconds,
-            onSlide = { update(minutes * 60 + it) },
+            canDecrease = totalSeconds - secondStep >= minTotalSeconds,
+            canIncrease = totalSeconds + secondStep <= maxTotalSeconds,
+            onSlide = { update(minutes * 60 + it * secondStep) },
             onSlideFinished = onValueChangeFinished,
-            onStep = { step(it) }
+            onStep = { step(it * secondStep) }
         )
     }
 }

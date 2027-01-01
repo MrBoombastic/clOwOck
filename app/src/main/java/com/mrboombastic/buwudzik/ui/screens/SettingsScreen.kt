@@ -493,6 +493,8 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                 })
             }
 
+            AppExtraSettings(navController, viewModel, repository)
+
             Spacer(modifier = Modifier.height(16.dp))
             HorizontalDivider()
             Spacer(modifier = Modifier.height(16.dp))

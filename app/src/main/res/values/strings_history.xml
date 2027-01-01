@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_keep">Keep history</string>
+    <string name="history_connect_to_change">Connect to change</string>
+    <string name="history_needs_fw">Needs firmware version 6</string>
+    <string name="history_reading">Reading from the clock…</string>
+    <string name="history_every_half_hour">A reading every half hour</string>
+    <string name="history_range_day">Day</string>
+    <string name="history_range_week">Week</string>
+    <string name="history_range_month">Month</string>
+    <string name="history_range_year">Year</string>
+    <string name="history_no_readings">No readings yet</string>
+    <string name="history_temperature">Temperature</string>
+    <string name="history_humidity">Humidity</string>
+    <string name="history_stat_now">Now</string>
+    <string name="history_stat_low">Low</string>
+    <string name="history_stat_high">High</string>
+    <string name="history_stat_average">Average</string>
+    <plurals name="history_readings_count">
+        <item quantity="one">%d reading</item>
+        <item quantity="other">%d readings</item>
+    </plurals>
+
+    <!-- Modified firmware guide -->
+    <string name="plus_guide_title">Modified firmware</string>
+    <string name="plus_guide_bt_off_title">Turn Bluetooth off</string>
+    <string name="plus_guide_bt_off_body">In the app: Home → Clock Bluetooth.\nOn the clock: hold the button 10 seconds until bt:OF, then release. To turn on again: the same, until bt:ON.\nAfter installing new batteries Bluetooth stays on for 5 minutes.</string>
+    <string name="plus_guide_all_alarms_title">All alarms on or off</string>
+    <string name="plus_guide_all_alarms_body">Hold the button 6 seconds until AL:ON or AL:OF, then release (before 10 seconds).</string>
+    <string name="plus_guide_alarm1_title">Set alarm 1 with the button</string>
+    <string name="plus_guide_alarm1_body">Press 3 times, then hold. Holding moves the time in 5-minute steps.\nWait 4 seconds: snooze on or off (SN:ON / SN:OF), a press changes it.\nWait 4 more seconds: saved.</string>
+    <string name="plus_guide_set_time_title">Set date and time with the button</string>
+    <string name="plus_guide_set_time_body">Press 5 times, then hold. Year, month, day, hour and minute come one after another.\nHolding changes the number; wait 4 seconds for the next one.</string>
+    <string name="plus_guide_end_alarm_title">End an alarm for good</string>
+    <string name="plus_guide_end_alarm_body">While it rings or waits in snooze: hold the button 2 seconds, or press twice. A short press only snoozes.\nA quiet beep can confirm it, in the app: Home → Device settings → Alarm settings → Beep when ended.</string>
+    <string name="plus_guide_soft_start_title">Soft start</string>
+    <string name="plus_guide_soft_start_body">An alarm begins quietly and grows to its volume. In the app: Home → Device settings → Sound → Soft start. Each alarm can be left out.</string>
+    <string name="plus_guide_skip_title">Skip alarms</string>
+    <string name="plus_guide_skip_body">All of tomorrow\'s alarms: the switch on Home. One repeating alarm: open it in Alarms and choose Skip next. They ring again by themselves after that.</string>
+    <string name="plus_guide_snooze_title">Snooze length and default</string>
+    <string name="plus_guide_snooze_body">In the app: Home → Device settings → Alarm settings.</string>
+    <string name="plus_guide_date_alarm_title">Alarm on a date</string>
+    <string name="plus_guide_date_alarm_body">In the app: open an alarm in Alarms, leave the days empty and choose a date.</string>
+    <string name="plus_guide_timer_title">Timer</string>
+    <string name="plus_guide_timer_body">In the app: Alarms → Timer: a time from the list, or Other for hours, minutes and seconds. The clock rings when the time is up, also with the phone away.\nTo see it on the clock: Home → Device settings → Display.</string>
+    <string name="plus_guide_calibrate_title">Calibrates the time</string>
+    <string name="plus_guide_calibrate_body">Every connection sets the time and teaches the clock how much it drifts; it then corrects itself. In the app: Home → Device settings → Date and time → Clock accuracy.</string>
+    <string name="plus_guide_summer_title">Summer and winter time</string>
+    <string name="plus_guide_summer_body">The clock changes the hour automatically, also with no phone near. In the app: Home → Device settings → Date and time.</string>
+    <string name="plus_guide_hourly_beep_title">Hourly beep</string>
+    <string name="plus_guide_hourly_beep_body">A short beep on the hour, in the hours you choose. In the app: Home → Device settings → Sound → Hourly beep.</string>
+    <string name="plus_guide_ringtone_title">Your own ringtone</string>
+    <string name="plus_guide_ringtone_body">In the app: Home → Device settings → Sound → Upload ringtone, then choose a ringtone or a song from the phone. You mark the start and the end of the part, up to about 6 minutes, depending on the sound format.</string>
+    <string name="plus_guide_phone_ringtones_title">Ringtones on the phone</string>
+    <string name="plus_guide_phone_ringtones_body">A cut part can be saved without sending it, also away from the clock: Save in the cutting window. It is kept ready to send, in the chosen sound format, under My ringtones.\nTo copy the clock\'s own ringtone: Home → Device settings → Sound → Upload ringtone → Back up to the phone.</string>
+    <string name="plus_guide_history_title">History</string>
+    <string name="plus_guide_history_body">The clock keeps temperature and humidity every half hour, even with Bluetooth off. In the app: the History page; it can be turned off at the top.</string>
+    <string name="plus_guide_volume_title">Clearer volume steps</string>
+    <string name="plus_guide_volume_body">Each volume level is twice as loud as the one before. In the app: Home → Device settings → Sound → volume.</string>
+    <string name="plus_guide_log_title">Log</string>
+    <string name="plus_guide_log_body">The clock remembers what happened. It is added to the app\'s log: Home → Settings → Send log.</string>
+    <string name="plus_guide_pin_title">PIN</string>
+    <string name="plus_guide_pin_body">Only phones that know the code can connect. In the app: Home → Device settings → General → PIN.</string>
+    <string name="plus_guide_reset_title">Factory reset</string>
+    <string name="plus_guide_reset_body">Hold the button 20 seconds. Erases the alarms and settings, and removes a forgotten PIN.</string>
+
+    <!-- Button guide -->
+    <string name="manual_title">Button guide</string>
+    <string name="manual_image_desc">The clock from the front, with its only button on top</string>
+    <string name="manual_legend">Dots are short presses, a bar is holding the button. The arrow shows what appears on the clock.</string>
+</resources>

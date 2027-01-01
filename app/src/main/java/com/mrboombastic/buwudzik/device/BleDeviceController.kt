@@ -337,6 +337,15 @@ class BleDeviceController(private val context: Context) : DeviceController {
                 }
                 BluetoothProfile.STATE_DISCONNECTED -> {
                     AppLogger.d(TAG, "Disconnected from GATT server (status: $status)")
+                    // The original firmware drops the link (status 19) instead of answering when a
+                    // stored token is wrong (e.g. after it was reinstalled). Forget the token so the
+                    // next try pairs again, and tell the user to put the clock in pairing mode.
+                    if (status == 19 && !isAuthenticated && !isPendingPairing && authConfirmSent) { // 19 = the clock hung up; a lost signal (8) must not forget a good token
+                        currentDeviceMac?.let(tokenStorage::removeToken)
+                        AppLogger.w(TAG, "login dropped by the clock: stored token forgotten, pairing needed")
+                        pendingAckContinuations.remove(Command.AUTH_CONFIRM)?.resumeWithException(
+                            Exception(context.getString(com.mrboombastic.buwudzik.R.string.pairing_mode_required)))
+                    }
                     clearConnectionState(status)
                 }
             }
@@ -674,7 +683,17 @@ class BleDeviceController(private val context: Context) : DeviceController {
         }
     }
 
-    private suspend fun authenticate(): Boolean = gattMutex.withLock {
+    private suspend fun authenticate(): Boolean = try { authenticateOnce() } catch (e: kotlinx.coroutines.TimeoutCancellationException) {
+        // No answer to the stored token: same as a refusal (see the disconnect handler).
+        if (!isPendingPairing) {
+            currentDeviceMac?.let(tokenStorage::removeToken)
+            AppLogger.w(TAG, "login got no answer: stored token forgotten, pairing needed")
+            throw Exception(context.getString(com.mrboombastic.buwudzik.R.string.pairing_mode_required))
+        }
+        throw e
+    }
+
+    private suspend fun authenticateOnce(): Boolean = gattMutex.withLock {
         withContext(NonCancellable) {
             withTimeout(TIMEOUT_AUTHENTICATION.milliseconds) {
                 suspendCancellableCoroutine { continuation ->
@@ -866,7 +885,7 @@ class BleDeviceController(private val context: Context) : DeviceController {
                         return@suspendCancellableCoroutine
                     }
                     scope.launch {
-                        if (!writeCharacteristicWithRetry(dataWriteChar, payload)) {
+                        if (!writeCharacteristicWithRetry(dataWriteChar, payload) && continuation.isActive) { // isActive: a dropped link already answered; answering twice crashed
                             pendingAckContinuations.remove(Command.SET_SETTINGS)
                             continuation.resumeWithException(Exception("writeCharacteristic failed for settings"))
                         }
@@ -1024,7 +1043,7 @@ class BleDeviceController(private val context: Context) : DeviceController {
                     }
                     pendingAckContinuations[Command.PREVIEW_BRIGHTNESS] = continuation
                     scope.launch {
-                        if (!writeCharacteristicWithRetry(dataWriteChar, command)) {
+                        if (!writeCharacteristicWithRetry(dataWriteChar, command) && continuation.isActive) {
                             pendingAckContinuations.remove(Command.PREVIEW_BRIGHTNESS)
                             continuation.resume(false)
                         }
@@ -1061,7 +1080,7 @@ class BleDeviceController(private val context: Context) : DeviceController {
                     }
                     pendingAckContinuations[Command.PREVIEW_RINGTONE] = continuation
                     scope.launch {
-                        if (!writeCharacteristicWithRetry(dataWriteChar, command)) {
+                        if (!writeCharacteristicWithRetry(dataWriteChar, command) && continuation.isActive) {
                             pendingAckContinuations.remove(Command.PREVIEW_RINGTONE)
                             continuation.resumeWithException(Exception("writeCharacteristic failed for command"))
                         }
@@ -1076,7 +1095,7 @@ class BleDeviceController(private val context: Context) : DeviceController {
      * Uploads a ringtone. Holds [gattMutex] for the whole transfer, so alarm/settings reads issued
      * meanwhile wait their turn instead of colliding with it on the single Android GATT queue.
      */
-    override suspend fun uploadAudio(audioData: ByteArray, signature: ByteArray, onProgress: (Float) -> Unit): Boolean =
+    override suspend fun uploadAudio(audioData: ByteArray, signature: ByteArray, sampleRate: Int, onProgress: (Float) -> Unit): Boolean =
         gattMutex.withLock {
             withBusy {
                 performAudioUpload(audioData, signature, onProgress)

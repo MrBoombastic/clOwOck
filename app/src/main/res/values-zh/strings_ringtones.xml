@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ringtone page -->
+    <string name="ringtones_title">铃声</string>
+    <string name="ringtones_on_clock">在时钟上</string>
+    <string name="ringtones_back_up">备份到手机</string>
+    <string name="ringtones_back_up_desc">在您的文件夹中保留一份时钟铃声</string>
+    <string name="ringtones_ready_made_on_clock">时钟使用的是现成铃声</string>
+    <string name="ringtones_choose_song">选择歌曲</string>
+    <string name="ringtones_from_phone">来自手机</string>
+    <string name="ringtones_mine">我的铃声</string>
+    <string name="ringtones_mine_empty">您保存的铃声会显示在这里</string>
+    <string name="ringtones_folder">文件夹</string>
+    <string name="ringtones_folder_not_chosen">未选择</string>
+    <string name="ringtones_folder_not_found">未找到。请重新选择</string>
+    <string name="ringtones_ready_made">现成铃声</string>
+    <string name="ringtones_current">当前时钟铃声</string>
+    <string name="ringtones_play">播放</string>
+    <string name="ringtones_stop">停止</string>
+    <string name="ringtones_send_ask">发送到时钟？</string>
+    <string name="ringtones_send">发送</string>
+    <string name="ringtones_send_to_clock">发送到时钟</string>
+    <string name="ringtones_rename">重命名</string>
+    <string name="ringtones_share">分享</string>
+    <string name="ringtones_delete">删除</string>
+    <string name="ringtones_delete_ask">从手机中删除？</string>
+    <string name="ringtones_saved">已保存</string>
+    <string name="ringtones_not_saved">未能保存</string>
+    <string name="ringtones_damaged">此文件已损坏</string>
+    <string name="ringtones_failed">操作失败</string>
+    <string name="ringtones_no_format">此时钟无法播放该格式</string>
+    <string name="ringtones_too_long_for_clock">对此时钟来说太长</string>
+    <string name="ringtones_copying">正在复制铃声…</string>
+    <string name="ringtones_saving">正在保存…</string>
+    <string name="ringtones_no_own">时钟中没有您的自定义铃声</string>
+    <string name="ringtones_not_copied">未能保存。请靠近时钟后重试</string>
+    <string name="ringtones_unnamed">铃声</string>
+    <string name="ringtones_length_format">%1$s · %2$s</string>
+
+    <!-- Choosing a part of a song -->
+    <string name="ringtones_trim_title">选取片段</string>
+    <string name="ringtones_trim_start_here">从这里开始</string>
+    <string name="ringtones_trim_end_here">在这里结束</string>
+    <string name="ringtones_trim_start">开始</string>
+    <string name="ringtones_trim_end">结束</string>
+    <string name="ringtones_trim_of_max">共 %1$s</string>
+    <string name="ringtones_trim_used">已用 %1$d%%</string>
+    <string name="ringtones_trim_too_long">过长。最长 %1$s</string>
+    <string name="ringtones_trim_sending_time">发送到时钟：约 %1$s</string>
+    <string name="ringtones_trim_example">例如 %1$s</string>
+    <string name="ringtones_format">声音格式</string>
+    <string name="ringtones_format_automatic">自动</string>
+    <string name="ringtones_format_automatic_value">自动 · %1$s</string>
+    <string name="ringtones_format_best">能容纳的最佳格式</string>
+    <string name="ringtones_format_up_to">最长 %1$s</string>
+    <string name="ringtones_channel_mono">单声道（左 + 右）</string>
+    <string name="ringtones_channel_left">左</string>
+    <string name="ringtones_channel_right">右</string>
+    <plurals name="ringtones_about_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="ringtones_about_minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+</resources>

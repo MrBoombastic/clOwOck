@@ -24,7 +24,7 @@ data class DeviceShareData(
      */
     fun toProfile(existing: DeviceProfile?, defaultAlias: String): DeviceProfile {
         val sharedBatteryType =
-            batteryType.takeIf { it == BatteryType.ALKALINE || it == BatteryType.NIMH }
+            batteryType.takeIf { it in BatteryType.all }
         if (existing != null) {
             return existing.copy(batteryType = sharedBatteryType ?: existing.batteryType)
         }

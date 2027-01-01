@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History -->
+    <string name="history_title">Historique</string>
+    <string name="history_keep">Conserver l\'historique</string>
+    <string name="history_connect_to_change">Connectez-vous pour modifier</string>
+    <string name="history_needs_fw">Nécessite la version 6 du firmware</string>
+    <string name="history_reading">Lecture depuis le réveil…</string>
+    <string name="history_every_half_hour">Une mesure toutes les demi-heures</string>
+    <string name="history_range_day">Jour</string>
+    <string name="history_range_week">Semaine</string>
+    <string name="history_range_month">Mois</string>
+    <string name="history_range_year">Année</string>
+    <string name="history_no_readings">Aucune mesure pour l\'instant</string>
+    <string name="history_temperature">Température</string>
+    <string name="history_humidity">Humidité</string>
+    <string name="history_stat_now">Actuel</string>
+    <string name="history_stat_low">Min</string>
+    <string name="history_stat_high">Max</string>
+    <string name="history_stat_average">Moyenne</string>
+    <plurals name="history_readings_count">
+        <item quantity="one">%d mesure</item>
+        <item quantity="many">%d mesures</item>
+        <item quantity="other">%d mesures</item>
+    </plurals>
+
+    <!-- Modified firmware guide -->
+    <string name="plus_guide_title">Firmware modifié</string>
+    <string name="plus_guide_bt_off_title">Désactiver le Bluetooth</string>
+    <string name="plus_guide_bt_off_body">Dans l\'application : Accueil → Bluetooth du réveil.\nSur le réveil : maintenez le bouton 10 secondes jusqu\'à bt:OF, puis relâchez. Pour le réactiver : de même, jusqu\'à bt:ON.\nAprès la mise en place de piles neuves, le Bluetooth reste activé 5 minutes.</string>
+    <string name="plus_guide_all_alarms_title">Activer ou désactiver toutes les alarmes</string>
+    <string name="plus_guide_all_alarms_body">Maintenez le bouton 6 secondes jusqu\'à AL:ON ou AL:OF, puis relâchez (avant 10 secondes).</string>
+    <string name="plus_guide_alarm1_title">Régler l\'alarme 1 avec le bouton</string>
+    <string name="plus_guide_alarm1_body">Appuyez 3 fois, puis maintenez. Maintenir fait avancer l\'heure par pas de 5 minutes.\nAttendez 4 secondes : répétition activée ou désactivée (SN:ON / SN:OF), un appui la change.\nAttendez encore 4 secondes : enregistré.</string>
+    <string name="plus_guide_set_time_title">Régler la date et l\'heure avec le bouton</string>
+    <string name="plus_guide_set_time_body">Appuyez 5 fois, puis maintenez. L\'année, le mois, le jour, l\'heure et les minutes se suivent.\nMaintenir change le nombre ; attendez 4 secondes pour passer au suivant.</string>
+    <string name="plus_guide_end_alarm_title">Arrêter définitivement une alarme</string>
+    <string name="plus_guide_end_alarm_body">Pendant qu\'elle sonne ou attend en répétition : maintenez le bouton 2 secondes, ou appuyez deux fois. Un appui court ne fait que répéter.\nUn bip discret peut le confirmer, dans l\'application : Accueil → Paramètres de l\'appareil → Réglages des alarmes → Bip à la fin.</string>
+    <string name="plus_guide_soft_start_title">Démarrage progressif</string>
+    <string name="plus_guide_soft_start_body">L\'alarme commence doucement et monte jusqu\'à son volume. Dans l\'application : Accueil → Paramètres de l\'appareil → Son → Démarrage progressif. Chaque alarme peut en être exclue.</string>
+    <string name="plus_guide_skip_title">Ignorer des alarmes</string>
+    <string name="plus_guide_skip_body">Toutes les alarmes de demain : l\'interrupteur sur l\'Accueil. Une alarme répétée : ouvrez-la dans Alarmes et choisissez Ignorer la prochaine. Elles sonnent de nouveau d\'elles-mêmes ensuite.</string>
+    <string name="plus_guide_snooze_title">Durée de répétition et réglage par défaut</string>
+    <string name="plus_guide_snooze_body">Dans l\'application : Accueil → Paramètres de l\'appareil → Réglages des alarmes.</string>
+    <string name="plus_guide_date_alarm_title">Alarme à une date</string>
+    <string name="plus_guide_date_alarm_body">Dans l\'application : ouvrez une alarme dans Alarmes, laissez les jours vides et choisissez une date.</string>
+    <string name="plus_guide_timer_title">Minuteur</string>
+    <string name="plus_guide_timer_body">Dans l\'application : Alarmes → Minuteur : une durée de la liste, ou Autre pour les heures, minutes et secondes. Le réveil sonne à la fin du temps, même sans le téléphone.\nPour le voir sur le réveil : Accueil → Paramètres de l\'appareil → Affichage.</string>
+    <string name="plus_guide_calibrate_title">Calibre l\'heure</string>
+    <string name="plus_guide_calibrate_body">Chaque connexion règle l\'heure et apprend au réveil de combien il dérive ; il se corrige ensuite tout seul. Dans l\'application : Accueil → Paramètres de l\'appareil → Date et heure → Précision du réveil.</string>
+    <string name="plus_guide_summer_title">Heure d\'été et d\'hiver</string>
+    <string name="plus_guide_summer_body">Le réveil change d\'heure automatiquement, même sans téléphone à proximité. Dans l\'application : Accueil → Paramètres de l\'appareil → Date et heure.</string>
+    <string name="plus_guide_hourly_beep_title">Bip horaire</string>
+    <string name="plus_guide_hourly_beep_body">Un bip court à chaque heure pile, aux heures choisies. Dans l\'application : Accueil → Paramètres de l\'appareil → Son → Bip horaire.</string>
+    <string name="plus_guide_ringtone_title">Votre propre sonnerie</string>
+    <string name="plus_guide_ringtone_body">Dans l\'application : Accueil → Paramètres de l\'appareil → Son → Télécharger une sonnerie, puis choisissez une sonnerie ou un morceau du téléphone. Vous marquez le début et la fin de l\'extrait, jusqu\'à environ 6 minutes, selon le format audio.</string>
+    <string name="plus_guide_phone_ringtones_title">Sonneries sur le téléphone</string>
+    <string name="plus_guide_phone_ringtones_body">Un extrait découpé peut être enregistré sans l\'envoyer, même loin du réveil : Enregistrer dans la fenêtre de découpe. Il est conservé prêt à l\'envoi, dans le format audio choisi, sous Mes sonneries.\nPour copier la sonnerie du réveil : Accueil → Paramètres de l\'appareil → Son → Télécharger une sonnerie → Sauvegarder sur le téléphone.</string>
+    <string name="plus_guide_history_title">Historique</string>
+    <string name="plus_guide_history_body">Le réveil conserve la température et l\'humidité toutes les demi-heures, même avec le Bluetooth désactivé. Dans l\'application : la page Historique ; on peut le désactiver en haut.</string>
+    <string name="plus_guide_volume_title">Paliers de volume plus nets</string>
+    <string name="plus_guide_volume_body">Chaque niveau de volume est deux fois plus fort que le précédent. Dans l\'application : Accueil → Paramètres de l\'appareil → Son → volume.</string>
+    <string name="plus_guide_log_title">Journal</string>
+    <string name="plus_guide_log_body">Le réveil mémorise ce qui s\'est passé. Cela est ajouté au journal de l\'application : Accueil → Paramètres → Envoyer le journal.</string>
+    <string name="plus_guide_pin_title">PIN</string>
+    <string name="plus_guide_pin_body">Seuls les téléphones qui connaissent le code peuvent se connecter. Dans l\'application : Accueil → Paramètres de l\'appareil → Général → PIN.</string>
+    <string name="plus_guide_reset_title">Réinitialisation d\'usine</string>
+    <string name="plus_guide_reset_body">Maintenez le bouton 20 secondes. Efface les alarmes et les réglages, et supprime un PIN oublié.</string>
+
+    <!-- Button guide -->
+    <string name="manual_title">Guide du bouton</string>
+    <string name="manual_image_desc">Le réveil vu de face, avec son unique bouton en haut</string>
+    <string name="manual_legend">Les points sont des appuis courts, une barre est un appui long. La flèche montre ce qui s\'affiche sur le réveil.</string>
+</resources>

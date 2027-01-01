@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History -->
+    <string name="history_title">Verlauf</string>
+    <string name="history_keep">Verlauf speichern</string>
+    <string name="history_connect_to_change">Zum Ändern verbinden</string>
+    <string name="history_needs_fw">Benötigt Firmware-Version 6</string>
+    <string name="history_reading">Wird vom Wecker gelesen…</string>
+    <string name="history_every_half_hour">Ein Messwert jede halbe Stunde</string>
+    <string name="history_range_day">Tag</string>
+    <string name="history_range_week">Woche</string>
+    <string name="history_range_month">Monat</string>
+    <string name="history_range_year">Jahr</string>
+    <string name="history_no_readings">Noch keine Messwerte</string>
+    <string name="history_temperature">Temperatur</string>
+    <string name="history_humidity">Luftfeuchtigkeit</string>
+    <string name="history_stat_now">Jetzt</string>
+    <string name="history_stat_low">Min.</string>
+    <string name="history_stat_high">Max.</string>
+    <string name="history_stat_average">Mittel</string>
+    <plurals name="history_readings_count">
+        <item quantity="one">%d Messwert</item>
+        <item quantity="other">%d Messwerte</item>
+    </plurals>
+
+    <!-- Modified firmware guide -->
+    <string name="plus_guide_title">Modifizierte Firmware</string>
+    <string name="plus_guide_bt_off_title">Bluetooth ausschalten</string>
+    <string name="plus_guide_bt_off_body">In der App: Startseite → Wecker-Bluetooth.\nAm Wecker: Taste 10 Sekunden lang halten, bis bt:OF erscheint, dann loslassen. Zum Wiedereinschalten: genauso, bis bt:ON.\nNach dem Einlegen neuer Batterien bleibt Bluetooth 5 Minuten lang an.</string>
+    <string name="plus_guide_all_alarms_title">Alle Alarme ein oder aus</string>
+    <string name="plus_guide_all_alarms_body">Taste 6 Sekunden lang halten, bis AL:ON oder AL:OF erscheint, dann loslassen (vor 10 Sekunden).</string>
+    <string name="plus_guide_alarm1_title">Alarm 1 mit der Taste stellen</string>
+    <string name="plus_guide_alarm1_body">3-mal drücken, dann halten. Beim Halten ändert sich die Zeit in 5-Minuten-Schritten.\n4 Sekunden warten: Schlummern ein oder aus (SN:ON / SN:OF), ein Druck ändert es.\nWeitere 4 Sekunden warten: gespeichert.</string>
+    <string name="plus_guide_set_time_title">Datum und Uhrzeit mit der Taste stellen</string>
+    <string name="plus_guide_set_time_body">5-mal drücken, dann halten. Jahr, Monat, Tag, Stunde und Minute folgen nacheinander.\nHalten ändert die Zahl; für die nächste 4 Sekunden warten.</string>
+    <string name="plus_guide_end_alarm_title">Alarm endgültig beenden</string>
+    <string name="plus_guide_end_alarm_body">Während er klingelt oder im Schlummern wartet: Taste 2 Sekunden lang halten oder zweimal drücken. Ein kurzer Druck schlummert nur.\nEin leiser Piepton kann es bestätigen, in der App: Startseite → Geräteeinstellungen → Alarmeinstellungen → Piepton beim Beenden.</string>
+    <string name="plus_guide_soft_start_title">Sanfter Start</string>
+    <string name="plus_guide_soft_start_body">Ein Alarm beginnt leise und wird bis zu seiner Lautstärke lauter. In der App: Startseite → Geräteeinstellungen → Ton → Sanfter Start. Einzelne Alarme können ausgenommen werden.</string>
+    <string name="plus_guide_skip_title">Alarme aussetzen</string>
+    <string name="plus_guide_skip_body">Alle Alarme von morgen: der Schalter auf der Startseite. Ein wiederkehrender Alarm: unter „Alarme“ öffnen und „Nächsten aussetzen“ wählen. Danach klingeln sie von selbst wieder.</string>
+    <string name="plus_guide_snooze_title">Schlummerdauer und Voreinstellung</string>
+    <string name="plus_guide_snooze_body">In der App: Startseite → Geräteeinstellungen → Alarmeinstellungen.</string>
+    <string name="plus_guide_date_alarm_title">Alarm an einem Datum</string>
+    <string name="plus_guide_date_alarm_body">In der App: unter „Alarme“ einen Alarm öffnen, die Tage leer lassen und ein Datum wählen.</string>
+    <string name="plus_guide_timer_title">Timer</string>
+    <string name="plus_guide_timer_body">In der App: Alarme → Timer: eine Zeit aus der Liste oder „Andere“ für Stunden, Minuten und Sekunden. Der Wecker klingelt nach Ablauf, auch wenn das Telefon nicht da ist.\nUm ihn am Wecker zu sehen: Startseite → Geräteeinstellungen → Anzeige.</string>
+    <string name="plus_guide_calibrate_title">Kalibriert die Zeit</string>
+    <string name="plus_guide_calibrate_body">Jede Verbindung stellt die Zeit und zeigt dem Wecker, wie stark er abweicht; dann korrigiert er sich selbst. In der App: Startseite → Geräteeinstellungen → Datum und Uhrzeit → Ganggenauigkeit.</string>
+    <string name="plus_guide_summer_title">Sommer- und Winterzeit</string>
+    <string name="plus_guide_summer_body">Der Wecker stellt die Stunde automatisch um, auch ohne Telefon in der Nähe. In der App: Startseite → Geräteeinstellungen → Datum und Uhrzeit.</string>
+    <string name="plus_guide_hourly_beep_title">Stundensignal</string>
+    <string name="plus_guide_hourly_beep_body">Ein kurzer Piepton zur vollen Stunde, in den gewählten Stunden. In der App: Startseite → Geräteeinstellungen → Ton → Stundensignal.</string>
+    <string name="plus_guide_ringtone_title">Eigener Klingelton</string>
+    <string name="plus_guide_ringtone_body">In der App: Startseite → Geräteeinstellungen → Ton → Klingelton hochladen, dann einen Klingelton oder einen Song vom Telefon wählen. Sie markieren Anfang und Ende des Ausschnitts, bis etwa 6 Minuten, je nach Tonformat.</string>
+    <string name="plus_guide_phone_ringtones_title">Klingeltöne auf dem Telefon</string>
+    <string name="plus_guide_phone_ringtones_body">Ein Ausschnitt kann gespeichert werden, ohne ihn zu senden, auch fern vom Wecker: „Speichern“ im Zuschneidefenster. Er liegt dann sendebereit im gewählten Tonformat unter „Meine Klingeltöne“.\nUm den Klingelton des Weckers zu kopieren: Startseite → Geräteeinstellungen → Ton → Klingelton hochladen → Auf dem Telefon sichern.</string>
+    <string name="plus_guide_history_title">Verlauf</string>
+    <string name="plus_guide_history_body">Der Wecker speichert Temperatur und Luftfeuchtigkeit jede halbe Stunde, auch bei ausgeschaltetem Bluetooth. In der App: die Seite „Verlauf“; oben lässt er sich abschalten.</string>
+    <string name="plus_guide_volume_title">Deutlichere Lautstärkestufen</string>
+    <string name="plus_guide_volume_body">Jede Lautstärkestufe ist doppelt so laut wie die vorherige. In der App: Startseite → Geräteeinstellungen → Ton → Lautstärke.</string>
+    <string name="plus_guide_log_title">Protokoll</string>
+    <string name="plus_guide_log_body">Der Wecker merkt sich, was passiert ist. Das kommt ins App-Protokoll: Startseite → Einstellungen → Protokoll senden.</string>
+    <string name="plus_guide_pin_title">PIN</string>
+    <string name="plus_guide_pin_body">Nur Telefone, die den Code kennen, können sich verbinden. In der App: Startseite → Geräteeinstellungen → Allgemein → PIN.</string>
+    <string name="plus_guide_reset_title">Werkseinstellungen</string>
+    <string name="plus_guide_reset_body">Taste 20 Sekunden lang halten. Löscht Alarme und Einstellungen und entfernt eine vergessene PIN.</string>
+
+    <!-- Button guide -->
+    <string name="manual_title">Tastenanleitung</string>
+    <string name="manual_image_desc">Der Wecker von vorne, mit seiner einzigen Taste oben</string>
+    <string name="manual_legend">Punkte sind kurze Drücke, ein Balken ist Gedrückthalten. Der Pfeil zeigt, was auf dem Wecker erscheint.</string>
+</resources>

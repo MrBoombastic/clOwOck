@@ -77,9 +77,9 @@ object WidgetBleScanCoordinator {
         savePendingMacs(appContext, targetMacs)
 
         val filters = targetMacs.map { mac ->
+            // MAC only: the modified firmware advertises other service UUIDs than the original.
             ScanFilter.Builder()
                 .setDeviceAddress(mac)
-                .setServiceData(UUID_SERVICE_ADVERTISING, null)
                 .build()
         }
         val settings = ScanSettings.Builder()

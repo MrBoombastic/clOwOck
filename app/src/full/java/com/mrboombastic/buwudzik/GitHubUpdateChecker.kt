@@ -321,24 +321,10 @@ abstract class GitHubUpdateChecker(
 
     private fun isNewerVersion(latestVersion: String, currentVersion: String): Boolean {
         try {
-            val latest = parseVersion(latestVersion)
-            val current = parseVersion(currentVersion)
-
-            for (i in 0 until maxOf(latest.size, current.size)) {
-                val latestPart = latest.getOrNull(i) ?: 0
-                val currentPart = current.getOrNull(i) ?: 0
-                if (latestPart > currentPart) return true
-                if (latestPart < currentPart) return false
-            }
+            return compareAppVersions(latestVersion, currentVersion) > 0
         } catch (_: Exception) {
             return false
         }
-        return false
-    }
-
-    private fun parseVersion(version: String): List<Int> {
-        val parts = Regex("\\d+").findAll(version).map { it.value.toIntOrNull() ?: 0 }.toList()
-        return parts.ifEmpty { listOf(0) }
     }
 
     private fun extractChangelogForDisplay(body: String?): String? {
@@ -366,4 +352,43 @@ abstract class GitHubUpdateChecker(
     override fun close() {
         client.close()
     }
+}
+
+/**
+ * "2.0.0-beta.1-canary.7": the numbers (2.0.0) first, then a pre-release ("beta.1"), which is older than
+ * the same numbers without one, then the canary build number (7), where a stable release counts as 0.
+ */
+internal fun compareAppVersions(a: String, b: String): Int {
+    fun split(v: String): Triple<List<Int>, String, Int> {
+        val canary = Regex("-canary(?:\\.(\\d+))?$").find(v)
+        val rest = canary?.let { v.removeRange(it.range) } ?: v
+        return Triple(
+            parseVersion(rest.substringBefore('-')),
+            rest.substringAfter('-', ""),
+            canary?.groupValues?.get(1)?.toIntOrNull() ?: 0
+        )
+    }
+    val (aCore, aPre, aBuild) = split(a)
+    val (bCore, bPre, bBuild) = split(b)
+    compareParts(aCore, bCore).takeIf { it != 0 }?.let { return it }
+    val pre = when {
+        aPre.isEmpty() && bPre.isEmpty() -> 0
+        aPre.isEmpty() -> 1
+        bPre.isEmpty() -> -1
+        else -> compareParts(parseVersion(aPre), parseVersion(bPre))
+    }
+    return if (pre != 0) pre else aBuild.compareTo(bBuild)
+}
+
+private fun compareParts(latest: List<Int>, current: List<Int>): Int {
+    for (i in 0 until maxOf(latest.size, current.size)) {
+        val diff = (latest.getOrNull(i) ?: 0).compareTo(current.getOrNull(i) ?: 0)
+        if (diff != 0) return diff
+    }
+    return 0
+}
+
+private fun parseVersion(version: String): List<Int> {
+    val parts = Regex("\\d+").findAll(version).map { it.value.toIntOrNull() ?: 0 }.toList()
+    return parts.ifEmpty { listOf(0) }
 }

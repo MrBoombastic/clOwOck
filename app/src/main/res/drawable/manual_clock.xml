@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    PLACEHOLDER for the clock's button guide (ClockManualScreen).
+    Replace with the redrawn one-page guide. Keep roughly A4 proportions (1:1.414)
+    so pinch zoom and "keep inside" work as intended.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="210dp"
+    android:height="297dp"
+    android:viewportWidth="210"
+    android:viewportHeight="297">
+    <!-- Page -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FF757575"
+        android:strokeWidth="2"
+        android:pathData="M4,4 H206 V293 H4 Z" />
+    <!-- Inner frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFBDBDBD"
+        android:strokeWidth="1"
+        android:pathData="M16,16 H194 V281 H16 Z" />
+</vector>

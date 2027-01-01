@@ -60,12 +60,20 @@ class WidgetManualRefreshService : Service() {
         }
 
         createNotificationChannel()
-        ServiceCompat.startForeground(
-            this,
-            NOTIFICATION_ID,
-            createNotification(),
-            ServiceInfo.FOREGROUND_SERVICE_TYPE_CONNECTED_DEVICE
-        )
+        try {
+            ServiceCompat.startForeground(
+                this,
+                NOTIFICATION_ID,
+                createNotification(),
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_CONNECTED_DEVICE
+            )
+        } catch (e: Exception) {
+            // Android 14 refuses this when the nearby-devices permission is off: it crashed the app.
+            AppLogger.w(TAG, "[$mac] refresh not allowed now: ${e.message}")
+            SensorRepository(applicationContext, mac).setUpdateError(true)
+            stopSelf(startId)
+            return START_NOT_STICKY
+        }
 
         serviceScope.launch {
             scanMutex.withLock { refresh(mac) }

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History -->
+    <string name="history_title">Historia</string>
+    <string name="history_keep">Zapisuj historię</string>
+    <string name="history_connect_to_change">Połącz, aby zmienić</string>
+    <string name="history_needs_fw">Wymaga oprogramowania w wersji 6</string>
+    <string name="history_reading">Odczytywanie z zegara…</string>
+    <string name="history_every_half_hour">Odczyt co pół godziny</string>
+    <string name="history_range_day">Dzień</string>
+    <string name="history_range_week">Tydzień</string>
+    <string name="history_range_month">Miesiąc</string>
+    <string name="history_range_year">Rok</string>
+    <string name="history_no_readings">Brak odczytów</string>
+    <string name="history_temperature">Temperatura</string>
+    <string name="history_humidity">Wilgotność</string>
+    <string name="history_stat_now">Teraz</string>
+    <string name="history_stat_low">Min.</string>
+    <string name="history_stat_high">Maks.</string>
+    <string name="history_stat_average">Średnia</string>
+    <plurals name="history_readings_count">
+        <item quantity="one">%d odczyt</item>
+        <item quantity="few">%d odczyty</item>
+        <item quantity="many">%d odczytów</item>
+        <item quantity="other">%d odczytu</item>
+    </plurals>
+
+    <!-- Modified firmware guide -->
+    <string name="plus_guide_title">Zmodyfikowane oprogramowanie</string>
+    <string name="plus_guide_bt_off_title">Wyłączanie Bluetooth</string>
+    <string name="plus_guide_bt_off_body">W aplikacji: Ekran główny → Bluetooth zegara.\nNa zegarze: przytrzymaj przycisk 10 sekund, aż pojawi się bt:OF, i puść. Aby włączyć ponownie: tak samo, aż pojawi się bt:ON.\nPo włożeniu nowych baterii Bluetooth pozostaje włączony przez 5 minut.</string>
+    <string name="plus_guide_all_alarms_title">Wszystkie alarmy włączone lub wyłączone</string>
+    <string name="plus_guide_all_alarms_body">Przytrzymaj przycisk 6 sekund, aż pojawi się AL:ON lub AL:OF, i puść (przed upływem 10 sekund).</string>
+    <string name="plus_guide_alarm1_title">Ustawianie alarmu 1 przyciskiem</string>
+    <string name="plus_guide_alarm1_body">Naciśnij 3 razy, potem przytrzymaj. Przytrzymanie przesuwa czas co 5 minut.\nOdczekaj 4 sekundy: drzemka włączona lub wyłączona (SN:ON / SN:OF), naciśnięcie ją zmienia.\nOdczekaj kolejne 4 sekundy: zapisano.</string>
+    <string name="plus_guide_set_time_title">Ustawianie daty i godziny przyciskiem</string>
+    <string name="plus_guide_set_time_body">Naciśnij 5 razy, potem przytrzymaj. Rok, miesiąc, dzień, godzina i minuta pojawiają się po kolei.\nPrzytrzymanie zmienia liczbę; odczekaj 4 sekundy, aby przejść do następnej.</string>
+    <string name="plus_guide_end_alarm_title">Całkowite wyłączenie alarmu</string>
+    <string name="plus_guide_end_alarm_body">Gdy dzwoni lub czeka w drzemce: przytrzymaj przycisk 2 sekundy albo naciśnij dwa razy. Krótkie naciśnięcie włącza tylko drzemkę.\nMoże to potwierdzać cichy sygnał, w aplikacji: Ekran główny → Ustawienia urządzenia → Ustawienia alarmów → Sygnał po zakończeniu.</string>
+    <string name="plus_guide_soft_start_title">Łagodny start</string>
+    <string name="plus_guide_soft_start_body">Alarm zaczyna cicho i narasta do ustawionej głośności. W aplikacji: Ekran główny → Ustawienia urządzenia → Dźwięk → Łagodny start. Każdy alarm można z tego wyłączyć.</string>
+    <string name="plus_guide_skip_title">Pomijanie alarmów</string>
+    <string name="plus_guide_skip_body">Wszystkie jutrzejsze alarmy: przełącznik na ekranie głównym. Jeden powtarzany alarm: otwórz go w Alarmach i wybierz Pomiń następny. Potem alarmy znów dzwonią same.</string>
+    <string name="plus_guide_snooze_title">Długość drzemki i ustawienie domyślne</string>
+    <string name="plus_guide_snooze_body">W aplikacji: Ekran główny → Ustawienia urządzenia → Ustawienia alarmów.</string>
+    <string name="plus_guide_date_alarm_title">Alarm w wybranym dniu</string>
+    <string name="plus_guide_date_alarm_body">W aplikacji: otwórz alarm w Alarmach, zostaw dni puste i wybierz datę.</string>
+    <string name="plus_guide_timer_title">Minutnik</string>
+    <string name="plus_guide_timer_body">W aplikacji: Alarmy → Minutnik: czas z listy albo Inny, aby podać godziny, minuty i sekundy. Zegar zadzwoni po upływie czasu, także gdy telefon jest daleko.\nAby widzieć go na zegarze: Ekran główny → Ustawienia urządzenia → Wyświetlacz.</string>
+    <string name="plus_guide_calibrate_title">Kalibracja czasu</string>
+    <string name="plus_guide_calibrate_body">Każde połączenie ustawia czas i uczy zegar, o ile się rozchodzi; potem koryguje się on sam. W aplikacji: Ekran główny → Ustawienia urządzenia → Data i godzina → Dokładność zegara.</string>
+    <string name="plus_guide_summer_title">Czas letni i zimowy</string>
+    <string name="plus_guide_summer_body">Zegar sam przestawia godzinę, także bez telefonu w pobliżu. W aplikacji: Ekran główny → Ustawienia urządzenia → Data i godzina.</string>
+    <string name="plus_guide_hourly_beep_title">Sygnał co godzinę</string>
+    <string name="plus_guide_hourly_beep_body">Krótki sygnał o pełnej godzinie, w wybranych godzinach. W aplikacji: Ekran główny → Ustawienia urządzenia → Dźwięk → Sygnał co godzinę.</string>
+    <string name="plus_guide_ringtone_title">Własny dzwonek</string>
+    <string name="plus_guide_ringtone_body">W aplikacji: Ekran główny → Ustawienia urządzenia → Dźwięk → Wgraj dzwonek, potem wybierz dzwonek lub utwór z telefonu. Zaznacz początek i koniec fragmentu, maksymalnie około 6 minut, zależnie od formatu dźwięku.</string>
+    <string name="plus_guide_phone_ringtones_title">Dzwonki w telefonie</string>
+    <string name="plus_guide_phone_ringtones_body">Wycięty fragment można zapisać bez wysyłania, także z dala od zegara: Zapisz w oknie wycinania. Jest przechowywany gotowy do wysłania, w wybranym formacie dźwięku, w sekcji Moje dzwonki.\nAby skopiować własny dzwonek zegara: Ekran główny → Ustawienia urządzenia → Dźwięk → Wgraj dzwonek → Zapisz kopię w telefonie.</string>
+    <string name="plus_guide_history_title">Historia</string>
+    <string name="plus_guide_history_body">Zegar zapisuje temperaturę i wilgotność co pół godziny, nawet przy wyłączonym Bluetooth. W aplikacji: strona Historia; można ją wyłączyć na górze.</string>
+    <string name="plus_guide_volume_title">Wyraźniejsze poziomy głośności</string>
+    <string name="plus_guide_volume_body">Każdy poziom głośności jest dwa razy głośniejszy od poprzedniego. W aplikacji: Ekran główny → Ustawienia urządzenia → Dźwięk → głośność.</string>
+    <string name="plus_guide_log_title">Dziennik</string>
+    <string name="plus_guide_log_body">Zegar zapamiętuje, co się działo. Trafia to do dziennika aplikacji: Ekran główny → Ustawienia → Wyślij dziennik.</string>
+    <string name="plus_guide_pin_title">PIN</string>
+    <string name="plus_guide_pin_body">Połączyć mogą się tylko telefony znające kod. W aplikacji: Ekran główny → Ustawienia urządzenia → Ogólne → PIN.</string>
+    <string name="plus_guide_reset_title">Przywracanie ustawień fabrycznych</string>
+    <string name="plus_guide_reset_body">Przytrzymaj przycisk 20 sekund. Kasuje alarmy i ustawienia oraz usuwa zapomniany PIN.</string>
+
+    <!-- Button guide -->
+    <string name="manual_title">Obsługa przyciskiem</string>
+    <string name="manual_image_desc">Zegar od przodu, z jedynym przyciskiem na górze</string>
+    <string name="manual_legend">Kropki to krótkie naciśnięcia, pasek to przytrzymanie przycisku. Strzałka pokazuje, co pojawi się na zegarze.</string>
+</resources>

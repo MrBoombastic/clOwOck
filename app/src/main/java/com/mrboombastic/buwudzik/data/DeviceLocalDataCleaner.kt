@@ -12,6 +12,9 @@ object DeviceLocalDataCleaner {
         val mac = macAddress.normalizedBluetoothMac()
         if (mac.isEmpty()) return
         TokenStorage(context).removeToken(mac)
+        PinStorage(context).clear(mac)
+        TimeChecks.forget(context, mac)
+        MiKeyStore(context).forget(mac)
         SensorRepository.clearNamespaceForMac(context, mac)
         AlarmTitleRepository.clearNamespaceForMac(context, mac)
         WidgetPreferencesRepository(context).removeWidgetsBoundToMac(mac)

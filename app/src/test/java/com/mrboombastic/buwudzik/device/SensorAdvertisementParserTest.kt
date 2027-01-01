@@ -86,4 +86,18 @@ class SensorAdvertisementParserTest {
 
     private fun hex(value: String): ByteArray =
         value.split(' ').map { it.toInt(16).toByte() }.toByteArray()
+
+    @Test
+    fun impossibleReadingsAreNotUsed() {
+        fun ok(t: Double, h: Double) =
+            SensorAdvertisementParser.possible(ParsedSensorAdvertisement(t, h, 50))
+        assertEquals(true, ok(21.5, 40.0)); assertEquals(true, ok(-40.0, 0.0)); assertEquals(
+            true,
+            ok(85.0, 100.0)
+        )
+        assertEquals(false, ok(300.0, 40.0)); assertEquals(false, ok(-41.0, 40.0)); assertEquals(
+            false,
+            ok(20.0, 101.0)
+        )
+    }
 }

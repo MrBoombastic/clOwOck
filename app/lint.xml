@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- App texts use a plain hyphen "-" on purpose, not typographic dashes. -->
+    <issue id="TypographyDashes" severity="ignore" />
+    <!-- CGD1 is the clock's model name, not a typo. -->
+    <issue id="Typos">
+        <ignore regexp="CGD1" />
+    </issue>
+</lint>
